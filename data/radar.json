@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-27T16:31",
+ "gerado": "2026-11-28T15:17",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -173,20 +173,6 @@
    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4823",
    "visto_em": "2026-11-23T19:06",
    "novo_em": "2026-11-23"
-  },
-  {
-   "id": "86743457000101-1-000025/2026",
-   "orgao": "FUNDACAO HEMOCENTRO DE BRASILIA",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 12/2026",
-   "objeto": "Registro de preços para a aquisição de Materiais Médico-Hospitalares e Laboratoriais, visando atender às demandas das áreas técnicas da Fundação Hemocentro de Brasília (FHB)",
-   "valor": null,
-   "prazo": "2026-12-01",
-   "link": "https://pncp.gov.br/app/editais/86743457000101/2026/25",
-   "visto_em": "2026-11-18T15:55",
-   "novo_em": "2026-11-18"
   },
   {
    "id": "11470270000182-1-000129/2026",
@@ -425,6 +411,20 @@
    "link": "https://pncp.gov.br/app/editais/00497560000101/2026/325",
    "visto_em": "2026-11-25T16:59",
    "novo_em": "2026-11-25"
+  },
+  {
+   "id": "86743457000101-1-000025/2026",
+   "orgao": "FUNDACAO HEMOCENTRO DE BRASILIA",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 12/2026",
+   "objeto": "Registro de preços para a aquisição de Materiais Médico-Hospitalares e Laboratoriais, visando atender às demandas das áreas técnicas da Fundação Hemocentro de Brasília (FHB)",
+   "valor": null,
+   "prazo": "2026-12-11",
+   "link": "https://pncp.gov.br/app/editais/86743457000101/2026/25",
+   "visto_em": "2026-11-18T15:55",
+   "novo_em": "2026-11-18"
   },
   {
    "id": "00394700000108-1-000480/2026",
