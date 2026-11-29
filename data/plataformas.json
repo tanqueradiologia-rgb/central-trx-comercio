@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T15:22",
+ "gerado": "2026-11-29T15:51",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 279,
-   "visto_em": "2026-11-28"
+   "vezes": 285,
+   "visto_em": "2026-11-29"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 54,
-   "visto_em": "2026-11-28"
+   "vezes": 62,
+   "visto_em": "2026-11-29"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 22,
-   "visto_em": "2026-11-28"
+   "vezes": 24,
+   "visto_em": "2026-11-29"
   },
   {
    "dominio": "licitar.digital",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 55,
-   "visto_em": "2026-11-28"
+   "vezes": 61,
+   "visto_em": "2026-11-29"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 29,
-   "visto_em": "2026-11-26"
+   "vezes": 32,
+   "visto_em": "2026-11-29"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -462,6 +462,63 @@
    ]
   },
   {
+   "dominio": "comprasbr.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-19",
+   "visto_em": "2026-11-29",
+   "vezes": 7,
+   "exemplos": [
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-19"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-21"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº 041/2026",
+     "orgao": "MUNICIPIO DE SERRO",
+     "cidade": "Serro",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/18303271000181/2026/250",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50002",
+     "visto_em": "2026-11-25"
+    }
+   ]
+  },
+  {
    "dominio": "187.17.201.73",
    "nome": "",
    "tipo": "a classificar",
@@ -518,63 +575,6 @@
     }
    ],
    "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
-   "dominio": "comprasbr.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-19",
-   "visto_em": "2026-11-26",
-   "vezes": 6,
-   "exemplos": [
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-19"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-21"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº 041/2026",
-     "orgao": "MUNICIPIO DE SERRO",
-     "cidade": "Serro",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/18303271000181/2026/250",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50002",
-     "visto_em": "2026-11-25"
-    }
-   ]
   },
   {
    "dominio": "siades.es.gov.br",
@@ -799,6 +799,45 @@
    "nota": "Prefeitura de Sales Oliveira/SP (~11 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
+   "dominio": "aracariguama.sp.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-25",
+   "visto_em": "2026-11-29",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 28/2026",
+     "orgao": "MUNICIPIO DE ARACARIGUAMA",
+     "cidade": "Araçariguama",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/58993577000121/2026/146",
+     "url_origem": "https://www.aracariguama.sp.gov.br/portal/editais/0/1/828",
+     "visto_em": "2026-11-25"
+    },
+    {
+     "edital": "Edital nº 28/2026",
+     "orgao": "MUNICIPIO DE ARACARIGUAMA",
+     "cidade": "Araçariguama",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/58993577000121/2026/146",
+     "url_origem": "https://www.aracariguama.sp.gov.br/portal/editais/0/1/828",
+     "visto_em": "2026-11-26"
+    },
+    {
+     "edital": "Edital nº 28/2026",
+     "orgao": "MUNICIPIO DE ARACARIGUAMA",
+     "cidade": "Araçariguama",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/58993577000121/2026/146",
+     "url_origem": "https://www.aracariguama.sp.gov.br/portal/editais/0/1/828",
+     "visto_em": "2026-11-29"
+    }
+   ]
+  },
+  {
    "dominio": "cabralia.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -945,36 +984,6 @@
     }
    ],
    "nota": "Aracaju/SE, ~1.650 km do DF: frete come a margem de descartavel. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
-   "dominio": "aracariguama.sp.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-25",
-   "visto_em": "2026-11-26",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 28/2026",
-     "orgao": "MUNICIPIO DE ARACARIGUAMA",
-     "cidade": "Araçariguama",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/58993577000121/2026/146",
-     "url_origem": "https://www.aracariguama.sp.gov.br/portal/editais/0/1/828",
-     "visto_em": "2026-11-25"
-    },
-    {
-     "edital": "Edital nº 28/2026",
-     "orgao": "MUNICIPIO DE ARACARIGUAMA",
-     "cidade": "Araçariguama",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/58993577000121/2026/146",
-     "url_origem": "https://www.aracariguama.sp.gov.br/portal/editais/0/1/828",
-     "visto_em": "2026-11-26"
-    }
-   ]
   },
   {
    "dominio": "compras.barueri.sp.gov.br",
@@ -1127,6 +1136,36 @@
    ]
   },
   {
+   "dominio": "portalserratalhada.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-26",
+   "visto_em": "2026-11-29",
+   "vezes": 2,
+   "exemplos": [
+    {
+     "edital": "Edital nº 084/2026/2026",
+     "orgao": "MUNICIPIO DE SERRA TALHADA",
+     "cidade": "Serra Talhada",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/10282945000105/2026/122",
+     "url_origem": "http://www.portalserratalhada.com.br",
+     "visto_em": "2026-11-26"
+    },
+    {
+     "edital": "Edital nº 084/2026/2026",
+     "orgao": "MUNICIPIO DE SERRA TALHADA",
+     "cidade": "Serra Talhada",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/10282945000105/2026/122",
+     "url_origem": "http://www.portalserratalhada.com.br",
+     "visto_em": "2026-11-29"
+    }
+   ]
+  },
+  {
    "dominio": "pregaoareiassp.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1241,27 +1280,6 @@
    ]
   },
   {
-   "dominio": "portalserratalhada.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "vezes": 1,
-   "exemplos": [
-    {
-     "edital": "Edital nº 084/2026/2026",
-     "orgao": "MUNICIPIO DE SERRA TALHADA",
-     "cidade": "Serra Talhada",
-     "uf": "PE",
-     "link_pncp": "https://pncp.gov.br/app/editais/10282945000105/2026/122",
-     "url_origem": "http://www.portalserratalhada.com.br",
-     "visto_em": "2026-11-26"
-    }
-   ]
-  },
-  {
    "dominio": "serro.mg.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1305,13 +1323,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 760,
-  "com_origem": 588,
-  "sem_origem": 172,
-  "rodadas": 19,
-  "ultima_rodada": "2026-11-28T15:22",
+  "editais_lidos": 800,
+  "com_origem": 616,
+  "sem_origem": 184,
+  "rodadas": 20,
+  "ultima_rodada": "2026-11-29T15:51",
   "campos_usados": {
-   "link_sistema_origem": 35
+   "link_sistema_origem": 28
   }
  }
 }
