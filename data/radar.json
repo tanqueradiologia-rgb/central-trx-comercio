@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T15:46",
+ "gerado": "2026-11-30T20:28",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -439,6 +439,20 @@
    "link": "https://pncp.gov.br/app/editais/00394700000108/2026/480",
    "visto_em": "2026-11-26T16:43",
    "novo_em": "2026-11-26"
+  },
+  {
+   "id": "11315213000129-1-000044/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE",
+   "cidade": "Santa Helena de Goiás",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 33/2026",
+   "objeto": "[LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COPA, COZINHA E DESCARTÁVEIS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+   "valor": null,
+   "prazo": "2026-12-11",
+   "link": "https://pncp.gov.br/app/editais/11315213000129/2026/44",
+   "visto_em": "2026-11-30T20:28",
+   "novo_em": "2026-11-30"
   },
   {
    "id": "00394700000108-1-000483/2026",
