@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T05:10",
+ "gerado": "2026-12-02T10:04",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 311,
+   "vezes": 332,
    "visto_em": "2026-12-02"
   },
   {
@@ -48,7 +48,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 9,
+   "vezes": 10,
    "visto_em": "2026-12-02"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 69,
+   "vezes": 72,
    "visto_em": "2026-12-02"
   },
   {
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 26,
-   "visto_em": "2026-11-30"
+   "vezes": 27,
+   "visto_em": "2026-12-02"
   },
   {
    "dominio": "licitar.digital",
@@ -121,7 +121,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 68,
+   "vezes": 70,
    "visto_em": "2026-12-02"
   },
   {
@@ -150,7 +150,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 36,
+   "vezes": 38,
    "visto_em": "2026-12-02"
   },
   {
@@ -170,7 +170,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 51,
+   "vezes": 52,
    "visto_em": "2026-12-02"
   },
   {
@@ -526,7 +526,7 @@
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
    "visto_em": "2026-12-02",
-   "vezes": 7,
+   "vezes": 8,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -582,8 +582,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-12",
-   "visto_em": "2026-11-16",
-   "vezes": 6,
+   "visto_em": "2026-12-02",
+   "vezes": 7,
    "exemplos": [
     {
      "edital": "Edital nº 12/2026",
@@ -799,6 +799,54 @@
    "nota": "Prefeitura de Sales Oliveira/SP (~11 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
+   "dominio": "licitamaisbrasil.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-20",
+   "visto_em": "2026-12-02",
+   "vezes": 4,
+   "exemplos": [
+    {
+     "edital": "Edital nº 0132026PEFME/2026",
+     "orgao": "MUNICIPIO DE APUIARES",
+     "cidade": "Apuiarés",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 0132026PEFME/2026",
+     "orgao": "MUNICIPIO DE APUIARES",
+     "cidade": "Apuiarés",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº PE 50/2026",
+     "orgao": "MUNICIPIO DE BATATAIS",
+     "cidade": "Batatais",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
+     "visto_em": "2026-12-02"
+    },
+    {
+     "edital": "Edital nº PE 50/2026",
+     "orgao": "MUNICIPIO DE BATATAIS",
+     "cidade": "Batatais",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
+     "visto_em": "2026-12-02"
+    }
+   ]
+  },
+  {
    "dominio": "aracariguama.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -951,45 +999,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/13792329000184/2026/266",
      "url_origem": "https://legisladocexterno.curitiba.pr.gov.br/DiariosConsultaExterna_PesquisaAvancada.aspx",
      "visto_em": "2026-11-26"
-    }
-   ]
-  },
-  {
-   "dominio": "licitamaisbrasil.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-20",
-   "visto_em": "2026-12-02",
-   "vezes": 3,
-   "exemplos": [
-    {
-     "edital": "Edital nº 0132026PEFME/2026",
-     "orgao": "MUNICIPIO DE APUIARES",
-     "cidade": "Apuiarés",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 0132026PEFME/2026",
-     "orgao": "MUNICIPIO DE APUIARES",
-     "cidade": "Apuiarés",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº PE 50/2026",
-     "orgao": "MUNICIPIO DE BATATAIS",
-     "cidade": "Batatais",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
-     "visto_em": "2026-12-02"
     }
    ]
   },
@@ -1383,11 +1392,11 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 880,
-  "com_origem": 684,
-  "sem_origem": 196,
-  "rodadas": 22,
-  "ultima_rodada": "2026-12-02T05:10",
+  "editais_lidos": 920,
+  "com_origem": 718,
+  "sem_origem": 202,
+  "rodadas": 23,
+  "ultima_rodada": "2026-12-02T10:04",
   "campos_usados": {
    "link_sistema_origem": 34
   }

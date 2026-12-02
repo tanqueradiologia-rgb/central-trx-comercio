@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T05:05",
+ "gerado": "2026-12-02T09:58",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -329,6 +329,20 @@
    "novo_em": "2026-11-23"
   },
   {
+   "id": "01567601000143-1-000365/2026",
+   "orgao": "UNIVERSIDADE FEDERAL DE GOIAS",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 199/2026",
+   "objeto": "BOTA, SEGURANÇA;  CAPACETE DE SEGURANÇA;  ESCADA ARTICULADA;  ESCADA, EXTENSÍVEL;  LUVA,\nBORRACHA;  LUVA DE PROTEÇÃO;  LUVA SEGURANÇA;  MÁSCARA, PROTEÇÃO;  ÓCULOS,\nPROTEÇÃO; RESPIRADOR",
+   "valor": null,
+   "prazo": "2026-12-04",
+   "link": "https://pncp.gov.br/app/editais/01567601000143/2026/365",
+   "visto_em": "2026-12-02T09:58",
+   "novo_em": "2026-12-02"
+  },
+  {
    "id": "00236968000111-1-000170/2026",
    "orgao": "MUNICIPIO DE NOVA CRIXAS",
    "cidade": "Nova Crixás",
@@ -525,6 +539,20 @@
    "novo_em": "2026-11-26"
   },
   {
+   "id": "11870726000100-1-000478/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MORRINHOS",
+   "cidade": "Morrinhos",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 64/2026",
+   "objeto": "SOLICITAÇÃO DE LICITAÇÃO PARA AQUISIÇÃO DE MATERIAL DE CONSUMO ODONTOLÓGICO",
+   "valor": null,
+   "prazo": "2026-12-14",
+   "link": "https://pncp.gov.br/app/editais/11870726000100/2026/478",
+   "visto_em": "2026-12-02T09:58",
+   "novo_em": "2026-12-02"
+  },
+  {
    "id": "15126437000305-1-004979/2026",
    "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
    "cidade": "Brasília",
@@ -536,6 +564,20 @@
    "prazo": "2026-12-16",
    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4979",
    "visto_em": "2026-12-02T05:05",
+   "novo_em": "2026-12-02"
+  },
+  {
+   "id": "01067479000146-1-000270/2026",
+   "orgao": "MUNICIPIO DE ANAPOLIS",
+   "cidade": "Anápolis",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 144/2026",
+   "objeto": "Registro de Preços para aquisição futura e eventual de materiais e insumos odontológicos, destinados a atender as demandas da Secretaria Municipal de Saúde de Anápolis e do Corpo de Bombeiros Militar - 3º BBM do Município de Anápolis",
+   "valor": null,
+   "prazo": "2026-12-17",
+   "link": "https://pncp.gov.br/app/editais/01067479000146/2026/270",
+   "visto_em": "2026-12-02T09:58",
    "novo_em": "2026-12-02"
   },
   {
