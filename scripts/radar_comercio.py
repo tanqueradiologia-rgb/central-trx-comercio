@@ -9,6 +9,9 @@ Regras desta primeira fase (12/11/2026, a refinar com o uso):
   dispensa), porque o fluxo de caixa da TRX Comércio ainda é pequeno.
 - Só DF e GO por padrão (entrega física; frete pesa), ajustável em UFS.
 - Descartáveis e insumos; medicamentos, equipamentos, serviços e obras ficam fora.
+- 02/12/2026 (Marcos): toda licitação de PRODUTO é da Central Comércio, inclusive
+  produto radiológico (filme, papel, avental plumbífero, EPI, gel de ultrassom).
+  A Central de laudos só trata serviço de laudo; o radar de lá descarta produto.
 
 Sem segredos: a API do PNCP é pública. O estado (IDs já vistos) fica em
 data/radar_vistos.json para a lista não zerar entre rodadas.
@@ -30,19 +33,25 @@ TERMOS = ["material hospitalar descartavel", "material medico hospitalar", "luva
           "mascara descartavel", "avental descartavel", "esparadrapo", "algodao hidrofilo",
           "touca descartavel", "papel grau cirurgico", "curativos", "equipo macrogotas",
           "material odontologico", "insumos odontologicos", "material de enfermagem",
-          "soro fisiologico", "cateter sonda"]
+          "soro fisiologico", "cateter sonda",
+          # produtos radiológicos da primeira fase do catálogo (02/12/2026)
+          "filme radiografico", "filme radiologico", "papel termico ultrassom", "avental plumbifero",
+          "protecao radiologica", "gel ultrassom", "gel para ultrassonografia"]
 
 # Tem de falar de material/insumo descartável ou hospitalar.
 DENTRO = ["descartav", "hospitalar", "luva", "seringa", "agulha", "gaze", "atadura", "compressa",
           "mascara", "avental", "esparadrapo", "algodao", "touca", "grau cirurgico", "curativo",
           "equipo", "cateter", "sonda", "enfermagem", "odontolog", "soro", "insumo", "scalp",
-          "abaixador", "termometro", "coletor", "fralda", "lencol", "campo operatorio"]
+          "abaixador", "termometro", "coletor", "fralda", "lencol", "campo operatorio",
+          "filme", "plumbif", "protecao radiolog", "gel", "papel termico", "material radiolog",
+          "materiais radiolog", "insumos radiolog"]
 
 # Fora do perfil: serviço, obra, equipamento permanente, medicamento, alimento, limpeza pesada.
 FORA = ["medicament", "farmac", "obra", "reforma", "engenharia", "pavimenta", "locacao", "comodato",
-        "manutencao", "prestacao de servico", "servicos de", "laudo", "radiolog", "telemedicina",
+        "manutencao", "prestacao de servico", "servicos de", "laudo", "telemedicina", "telerradiolog",
+        "realizacao de exames", "exames de", "exames por", "diagnostico por imagem",
         "consulta", "plantao", "mao de obra", "software", "equipament", "aparelho", "autoclave",
-        "cadeira odontologica", "compressor", "ultrassom", "raio-x", "raio x", "tomograf",
+        "cadeira odontologica", "compressor", "aparelho de ultrassom", "tomograf",
         "generos aliment", "merenda", "combustivel", "uniforme", "mobiliario", "informatica",
         "toner", "papelaria", "expediente", "veicul", "pneu", "grafic", "vale", "seguro",
         "limpeza predial", "vigilancia", "dedetiza", "lavanderia", "coffee", "evento",
