@@ -9,10 +9,7 @@
     "licitacao_estoque": "Wagner",
     "foco": "Descartáveis, produtos de aprovação sanitária mais simples e produtos radiológicos (filmes, insumos e contraste)"
   },
-  "acessos": [
-    "Marcos", "Natália", "Carla", "Wagner", "Ana Carolina",
-    "Bruno Sato", "Henrique", "Vinícius", "Diogo"
-  ],
+  "acessos": ["Marcos", "Carla", "Wagner"],
   "drive": {
     "pasta": "https://drive.google.com/drive/folders/17tmhkx6QGzJ6pik47iipRxHuwte01LuT",
     "repositorio": "https://drive.google.com/drive/folders/10Hu6M6btrXiu0oj6HI0sA3UmwUC6HY3R",

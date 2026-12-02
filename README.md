@@ -26,5 +26,7 @@ documento pertence às duas empresas.
 
 ## Acesso
 
-Equipe com a senha: Marcos, Natália, Carla, Wagner, Ana Carolina e os sócios.
-Drive direto: Marcos, Carla, Natália, Henrique e Wagner.
+Desde 02/12/2026 a central é só de Marcos, Carla e Wagner (decisão do Marcos).
+A senha anterior circulou com Natália, Ana Carolina e os sócios, então a troca do
+segredo `CENTRAL_SENHA` no GitHub é obrigatória para o restritivo valer; o Marcos
+troca e repassa a nova senha só aos três.
