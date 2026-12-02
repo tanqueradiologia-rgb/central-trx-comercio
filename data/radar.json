@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T20:28",
+ "gerado": "2026-12-02T05:05",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -413,6 +413,20 @@
    "novo_em": "2026-11-25"
   },
   {
+   "id": "35840659000130-1-000105/2026",
+   "orgao": "UNIVERSIDADE FEDERAL DE JATAI",
+   "cidade": "Jataí",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 123/2026",
+   "objeto": "Aquisição de insumos laboratoriais, reagentes químicos e materiais de apoio às atividades acadêmicas. A contratação visa garantir a continuidade das práticas de ensino e pesquisa.",
+   "valor": null,
+   "prazo": "2026-12-10",
+   "link": "https://pncp.gov.br/app/editais/35840659000130/2026/105",
+   "visto_em": "2026-12-02T05:05",
+   "novo_em": "2026-12-02"
+  },
+  {
    "id": "86743457000101-1-000025/2026",
    "orgao": "FUNDACAO HEMOCENTRO DE BRASILIA",
    "cidade": "Brasília",
@@ -455,6 +469,48 @@
    "novo_em": "2026-11-30"
   },
   {
+   "id": "01149624000138-1-000196/2026",
+   "orgao": "MUNICIPIO DE BOM JESUS",
+   "cidade": "Bom Jesus de Goiás",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 75/2026",
+   "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE MATERIAIS HOSPITALARES, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS UNIDADES VINCULADAS À SECRETARIA MUNICIPAL DE SAÚDE DE BOM JESUS DE GOIAS-GO",
+   "valor": null,
+   "prazo": "2026-12-11",
+   "link": "https://pncp.gov.br/app/editais/01149624000138/2026/196",
+   "visto_em": "2026-12-02T05:05",
+   "novo_em": "2026-12-02"
+  },
+  {
+   "id": "05858247000167-1-000098/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE",
+   "cidade": "Bom Jesus de Goiás",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 964/2026",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE MATERIAIS HOSPITALARES, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS UNIDADES VINCULADAS À SECRETARIA MUNICIPAL DE SAÚDE DE BOM JESUS DE GOIAS-GO",
+   "valor": null,
+   "prazo": "2026-12-11",
+   "link": "https://pncp.gov.br/app/editais/05858247000167/2026/98",
+   "visto_em": "2026-12-02T05:05",
+   "novo_em": "2026-12-02"
+  },
+  {
+   "id": "01409580000138-1-001838/2026",
+   "orgao": "ESTADO DE GOIAS",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 119761/2026",
+   "objeto": "Fornecimento de Bens e Materiais - MATERIAL DE CONSUMO MÉDICOS E ODONTOLÓGICOS, visando atender as metas de Planos de Aplicações firmado com o Governo Federal, para ações financiadas com recursos do Fundo Nacional de Segurança Pública (FNSP), dentro do eixo de valorização dos profissionais de segurança pública, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+   "valor": null,
+   "prazo": "2026-12-11",
+   "link": "https://pncp.gov.br/app/editais/01409580000138/2026/1838",
+   "visto_em": "2026-12-02T05:05",
+   "novo_em": "2026-12-02"
+  },
+  {
    "id": "00394700000108-1-000483/2026",
    "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
    "cidade": "Brasília",
@@ -467,6 +523,20 @@
    "link": "https://pncp.gov.br/app/editais/00394700000108/2026/483",
    "visto_em": "2026-11-26T16:43",
    "novo_em": "2026-11-26"
+  },
+  {
+   "id": "15126437000305-1-004979/2026",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 56/2026",
+   "objeto": "Aquisição de dispositivos médicos – insumos destinados à Agência Transfusional, para atender às necessidades do Hospital Universitário de Brasília (HUB).",
+   "valor": null,
+   "prazo": "2026-12-16",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4979",
+   "visto_em": "2026-12-02T05:05",
+   "novo_em": "2026-12-02"
   },
   {
    "id": "01179647000195-1-000414/2026",
