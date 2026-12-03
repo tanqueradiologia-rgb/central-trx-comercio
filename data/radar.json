@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T09:58",
+ "gerado": "2026-12-03T09:43",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -551,6 +551,20 @@
    "link": "https://pncp.gov.br/app/editais/11870726000100/2026/478",
    "visto_em": "2026-12-02T09:58",
    "novo_em": "2026-12-02"
+  },
+  {
+   "id": "10791831000182-1-000050/2026",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE BRASILIA",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 33/2026",
+   "objeto": "Aquisição de materiais de limpeza, higiene e descartáveis.",
+   "valor": null,
+   "prazo": "2026-12-15",
+   "link": "https://pncp.gov.br/app/editais/10791831000182/2026/50",
+   "visto_em": "2026-12-03T09:43",
+   "novo_em": "2026-12-03"
   },
   {
    "id": "15126437000305-1-004979/2026",

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T10:04",
+ "gerado": "2026-12-03T09:48",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 332,
-   "visto_em": "2026-12-02"
+   "vezes": 343,
+   "visto_em": "2026-12-03"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 72,
-   "visto_em": "2026-12-02"
+   "vezes": 78,
+   "visto_em": "2026-12-03"
   },
   {
    "dominio": "bionexo.com",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 4,
-   "visto_em": "2026-11-30"
+   "vezes": 5,
+   "visto_em": "2026-12-03"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 70,
-   "visto_em": "2026-12-02"
+   "vezes": 73,
+   "visto_em": "2026-12-03"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 38,
-   "visto_em": "2026-12-02"
+   "vezes": 40,
+   "visto_em": "2026-12-03"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -462,6 +462,121 @@
    ]
   },
   {
+   "dominio": "siades.es.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-19",
+   "visto_em": "2026-12-03",
+   "vezes": 9,
+   "exemplos": [
+    {
+     "edital": "Edital nº 145/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
+     "visto_em": "2026-11-19"
+    },
+    {
+     "edital": "Edital nº 145/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 149/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 145/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº 149/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
+     "visto_em": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "dominio": "187.17.201.73",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "ignorar",
+   "primeira_vez": "2026-11-12",
+   "visto_em": "2026-12-03",
+   "vezes": 8,
+   "exemplos": [
+    {
+     "edital": "Edital nº 12/2026",
+     "orgao": "MUNICIPIO DE QUEIROZ",
+     "cidade": "Queiroz",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/55",
+     "url_origem": "http://187.17.201.73:8078/comprasedital/",
+     "visto_em": "2026-11-12"
+    },
+    {
+     "edital": "Edital nº 12/2026",
+     "orgao": "MUNICIPIO DE QUEIROZ",
+     "cidade": "Queiroz",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/55",
+     "url_origem": "http://187.17.201.73:8078/comprasedital/",
+     "visto_em": "2026-11-12"
+    },
+    {
+     "edital": "Edital nº 8/2026",
+     "orgao": "MUNICIPIO DE QUEIROZ",
+     "cidade": "Queiroz",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/56",
+     "url_origem": "http://187.17.201.73:8078/comprasedital/",
+     "visto_em": "2026-11-14"
+    },
+    {
+     "edital": "Edital nº 8/2026",
+     "orgao": "MUNICIPIO DE QUEIROZ",
+     "cidade": "Queiroz",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/56",
+     "url_origem": "http://187.17.201.73:8078/comprasedital/",
+     "visto_em": "2026-11-15"
+    },
+    {
+     "edital": "Edital nº 8/2026",
+     "orgao": "MUNICIPIO DE QUEIROZ",
+     "cidade": "Queiroz",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/56",
+     "url_origem": "http://187.17.201.73:8078/comprasedital/",
+     "visto_em": "2026-11-15"
+    }
+   ],
+   "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
+  },
+  {
    "dominio": "comprasbr.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -519,119 +634,62 @@
    ]
   },
   {
-   "dominio": "siades.es.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-02",
-   "vezes": 8,
-   "exemplos": [
-    {
-     "edital": "Edital nº 145/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
-     "visto_em": "2026-11-19"
-    },
-    {
-     "edital": "Edital nº 145/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 149/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 145/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº 149/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
-     "visto_em": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "dominio": "187.17.201.73",
+   "dominio": "pregaobanrisul.com.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
-   "primeira_vez": "2026-11-12",
-   "visto_em": "2026-12-02",
-   "vezes": 7,
+   "primeira_vez": "2026-11-13",
+   "visto_em": "2026-12-03",
+   "vezes": 6,
    "exemplos": [
     {
-     "edital": "Edital nº 12/2026",
-     "orgao": "MUNICIPIO DE QUEIROZ",
-     "cidade": "Queiroz",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/55",
-     "url_origem": "http://187.17.201.73:8078/comprasedital/",
-     "visto_em": "2026-11-12"
+     "edital": "Edital nº 0030/2026",
+     "orgao": "MUNICIPIO DE CANDIDO GODOI",
+     "cidade": "Cândido Godói",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
+     "visto_em": "2026-11-13"
     },
     {
-     "edital": "Edital nº 12/2026",
-     "orgao": "MUNICIPIO DE QUEIROZ",
-     "cidade": "Queiroz",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/55",
-     "url_origem": "http://187.17.201.73:8078/comprasedital/",
-     "visto_em": "2026-11-12"
+     "edital": "Edital nº 0277/2026",
+     "orgao": "MUNICIPIO DE CANOAS",
+     "cidade": "Canoas",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/88577416000118/2026/232",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0277_2026/359419",
+     "visto_em": "2026-11-16"
     },
     {
-     "edital": "Edital nº 8/2026",
-     "orgao": "MUNICIPIO DE QUEIROZ",
-     "cidade": "Queiroz",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/56",
-     "url_origem": "http://187.17.201.73:8078/comprasedital/",
-     "visto_em": "2026-11-14"
+     "edital": "Edital nº 0074/2026",
+     "orgao": "MUNICIPIO DE INDEPENDENCIA",
+     "cidade": "Independência",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
+     "visto_em": "2026-11-17"
     },
     {
-     "edital": "Edital nº 8/2026",
-     "orgao": "MUNICIPIO DE QUEIROZ",
-     "cidade": "Queiroz",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/56",
-     "url_origem": "http://187.17.201.73:8078/comprasedital/",
-     "visto_em": "2026-11-15"
+     "edital": "Edital nº 0074/2026",
+     "orgao": "MUNICIPIO DE INDEPENDENCIA",
+     "cidade": "Independência",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
+     "visto_em": "2026-11-18"
     },
     {
-     "edital": "Edital nº 8/2026",
-     "orgao": "MUNICIPIO DE QUEIROZ",
-     "cidade": "Queiroz",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568749000105/2026/56",
-     "url_origem": "http://187.17.201.73:8078/comprasedital/",
-     "visto_em": "2026-11-15"
+     "edital": "Edital nº 0030/2026",
+     "orgao": "MUNICIPIO DE CANDIDO GODOI",
+     "cidade": "Cândido Godói",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
+     "visto_em": "2026-11-19"
     }
    ],
-   "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
+   "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
    "dominio": "portaldecompras.recife.pe.gov.br",
@@ -690,64 +748,6 @@
     }
    ],
    "nota": "Recife/PE, ~2.100 km do DF: frete come a margem de descartavel. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
-   "dominio": "pregaobanrisul.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "ignorar",
-   "primeira_vez": "2026-11-13",
-   "visto_em": "2026-11-19",
-   "vezes": 5,
-   "exemplos": [
-    {
-     "edital": "Edital nº 0030/2026",
-     "orgao": "MUNICIPIO DE CANDIDO GODOI",
-     "cidade": "Cândido Godói",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
-     "visto_em": "2026-11-13"
-    },
-    {
-     "edital": "Edital nº 0277/2026",
-     "orgao": "MUNICIPIO DE CANOAS",
-     "cidade": "Canoas",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/88577416000118/2026/232",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0277_2026/359419",
-     "visto_em": "2026-11-16"
-    },
-    {
-     "edital": "Edital nº 0074/2026",
-     "orgao": "MUNICIPIO DE INDEPENDENCIA",
-     "cidade": "Independência",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
-     "visto_em": "2026-11-17"
-    },
-    {
-     "edital": "Edital nº 0074/2026",
-     "orgao": "MUNICIPIO DE INDEPENDENCIA",
-     "cidade": "Independência",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
-     "visto_em": "2026-11-18"
-    },
-    {
-     "edital": "Edital nº 0030/2026",
-     "orgao": "MUNICIPIO DE CANDIDO GODOI",
-     "cidade": "Cândido Godói",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
-     "visto_em": "2026-11-19"
-    }
-   ],
-   "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
    "dominio": "189.112.90.177",
@@ -843,6 +843,45 @@
      "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
      "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
      "visto_em": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "dominio": "alcinopolis.ms.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-26",
+   "visto_em": "2026-12-03",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 22/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE DE ALCINOPOLIS",
+     "cidade": "Alcinópolis",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/11955273000106/2026/13",
+     "url_origem": "https://www.alcinopolis.ms.gov.br/site/wp-content/uploads/2026/11/Diario-Oficial-Eletronico-Edicao-no2.235-24-11-26.pdf",
+     "visto_em": "2026-11-26"
+    },
+    {
+     "edital": "Edital nº 25/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE DE ALCINOPOLIS",
+     "cidade": "Alcinópolis",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/11955273000106/2026/15",
+     "url_origem": "https://www.alcinopolis.ms.gov.br/site/wp-content/uploads/2026/11/Diario-Oficial-Eletronico-Edicao-no-2.237-26-11-26.pdf",
+     "visto_em": "2026-11-30"
+    },
+    {
+     "edital": "Edital nº 22/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE DE ALCINOPOLIS",
+     "cidade": "Alcinópolis",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/11955273000106/2026/17",
+     "url_origem": "https://www.alcinopolis.ms.gov.br/site/wp-content/uploads/2026/11/Diario-Oficial-Eletronico-Edicao-no2.235-24-11-26.pdf",
+     "visto_em": "2026-12-03"
     }
    ]
   },
@@ -999,36 +1038,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/13792329000184/2026/266",
      "url_origem": "https://legisladocexterno.curitiba.pr.gov.br/DiariosConsultaExterna_PesquisaAvancada.aspx",
      "visto_em": "2026-11-26"
-    }
-   ]
-  },
-  {
-   "dominio": "alcinopolis.ms.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-26",
-   "visto_em": "2026-11-30",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 22/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE DE ALCINOPOLIS",
-     "cidade": "Alcinópolis",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/11955273000106/2026/13",
-     "url_origem": "https://www.alcinopolis.ms.gov.br/site/wp-content/uploads/2026/11/Diario-Oficial-Eletronico-Edicao-no2.235-24-11-26.pdf",
-     "visto_em": "2026-11-26"
-    },
-    {
-     "edital": "Edital nº 25/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE DE ALCINOPOLIS",
-     "cidade": "Alcinópolis",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/11955273000106/2026/15",
-     "url_origem": "https://www.alcinopolis.ms.gov.br/site/wp-content/uploads/2026/11/Diario-Oficial-Eletronico-Edicao-no-2.237-26-11-26.pdf",
-     "visto_em": "2026-11-30"
     }
    ]
   },
@@ -1307,6 +1316,27 @@
    ]
   },
   {
+   "dominio": "m2atecnologia.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-03",
+   "visto_em": "2026-12-03",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº Nº 0212.02-2026-SRP-/2026",
+     "orgao": "MUNICIPIO DE IBICUITINGA",
+     "cidade": "Ibicuitinga",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/12461646000155/2026/56",
+     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/G6qT_uQ9SpyyWB_FLvf8KA.hJ08GirmwFS1/",
+     "visto_em": "2026-12-03"
+    }
+   ]
+  },
+  {
    "dominio": "morungaba.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1345,6 +1375,27 @@
      "link_pncp": "https://pncp.gov.br/app/editais/29138286000158/2026/80",
      "url_origem": "http://www.portaldecomprasnilopolis.com.br",
      "visto_em": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "dominio": "saveincloud.net",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-03",
+   "visto_em": "2026-12-03",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 2181/2026",
+     "orgao": "MUNICIPIO DE SAO PEDRO DO TURVO",
+     "cidade": "São Pedro do Turvo",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44567014000167/2026/109",
+     "url_origem": "http://pncpmap.jelastic.saveincloud.net",
+     "visto_em": "2026-12-03"
     }
    ]
   },
@@ -1392,13 +1443,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 920,
-  "com_origem": 718,
-  "sem_origem": 202,
-  "rodadas": 23,
-  "ultima_rodada": "2026-12-02T10:04",
+  "editais_lidos": 960,
+  "com_origem": 747,
+  "sem_origem": 213,
+  "rodadas": 24,
+  "ultima_rodada": "2026-12-03T09:48",
   "campos_usados": {
-   "link_sistema_origem": 34
+   "link_sistema_origem": 29
   }
  }
 }
