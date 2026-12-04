@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T06:03",
+ "gerado": "2026-12-04T16:21",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 362,
+   "vezes": 383,
    "visto_em": "2026-12-04"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 81,
+   "vezes": 84,
    "visto_em": "2026-12-04"
   },
   {
@@ -88,7 +88,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 28,
+   "vezes": 31,
    "visto_em": "2026-12-04"
   },
   {
@@ -99,7 +99,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 6,
+   "vezes": 7,
    "visto_em": "2026-12-04"
   },
   {
@@ -150,7 +150,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 44,
+   "vezes": 45,
    "visto_em": "2026-12-04"
   },
   {
@@ -641,7 +641,7 @@
    "decisao": "ignorar",
    "primeira_vez": "2026-11-12",
    "visto_em": "2026-12-04",
-   "vezes": 7,
+   "vezes": 8,
    "exemplos": [
     {
      "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
@@ -699,7 +699,7 @@
    "decisao": "ignorar",
    "primeira_vez": "2026-11-13",
    "visto_em": "2026-12-04",
-   "vezes": 7,
+   "vezes": 8,
    "exemplos": [
     {
      "edital": "Edital nº 0030/2026",
@@ -1103,6 +1103,36 @@
    ]
   },
   {
+   "dominio": "compras.campogrande.ms.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-26",
+   "visto_em": "2026-12-04",
+   "vezes": 2,
+   "exemplos": [
+    {
+     "edital": "Edital nº 194/2026",
+     "orgao": "MUNICIPIO DE CAMPO GRANDE",
+     "cidade": "Campo Grande",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501509000106/2026/224",
+     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/496/dados-edital",
+     "visto_em": "2026-11-26"
+    },
+    {
+     "edital": "Edital nº 211/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo Grande",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
+     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
+     "visto_em": "2026-12-04"
+    }
+   ]
+  },
+  {
    "dominio": "compras.manaus.am.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1295,27 +1325,6 @@
    ]
   },
   {
-   "dominio": "compras.campogrande.ms.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "vezes": 1,
-   "exemplos": [
-    {
-     "edital": "Edital nº 194/2026",
-     "orgao": "MUNICIPIO DE CAMPO GRANDE",
-     "cidade": "Campo Grande",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501509000106/2026/224",
-     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/496/dados-edital",
-     "visto_em": "2026-11-26"
-    }
-   ]
-  },
-  {
    "dominio": "m2atecnologia.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1440,16 +1449,37 @@
      "visto_em": "2026-11-19"
     }
    ]
+  },
+  {
+   "dominio": "tocosdomoji.mg.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-04"
+    }
+   ]
   }
  ],
  "estatistica": {
-  "editais_lidos": 1000,
-  "com_origem": 779,
-  "sem_origem": 221,
-  "rodadas": 25,
-  "ultima_rodada": "2026-12-04T06:03",
+  "editais_lidos": 1040,
+  "com_origem": 812,
+  "sem_origem": 228,
+  "rodadas": 26,
+  "ultima_rodada": "2026-12-04T16:21",
   "campos_usados": {
-   "link_sistema_origem": 32
+   "link_sistema_origem": 33
   }
  }
 }

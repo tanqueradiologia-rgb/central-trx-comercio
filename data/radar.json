@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T05:57",
+ "gerado": "2026-12-04T16:15",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -376,7 +376,7 @@
    "cidade": "Luziânia",
    "uf": "GO",
    "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 51/2026",
+   "edital": "Edital nº 52878/2026",
    "objeto": "REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MATERIAIS MÉDICO- HOSPITALARES, PARA ABASTECIMENTO E DISTRIBUIÇÃO JUNTO AS UNIDADES DE\nSAÚDE VINCULADAS A SECRETARIA DE SAÚDE DE LUZIÂNIA-GO.",
    "valor": null,
    "prazo": "2026-12-08",
@@ -648,6 +648,34 @@
    "prazo": "2026-12-17",
    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5010",
    "visto_em": "2026-12-04T05:57",
+   "novo_em": "2026-12-04"
+  },
+  {
+   "id": "10514375000123-1-000008/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE - FMS",
+   "cidade": "Jussara",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº (17577) | 10-0/2026",
+   "objeto": "AQUISIÇÃO DE INSUMOS E MATERIAIS HOSPITALARES.",
+   "valor": null,
+   "prazo": "2026-12-18",
+   "link": "https://pncp.gov.br/app/editais/10514375000123/2026/8",
+   "visto_em": "2026-12-04T16:15",
+   "novo_em": "2026-12-04"
+  },
+  {
+   "id": "02922128000138-1-000047/2026",
+   "orgao": "MUNICIPIO DE JUSSARA",
+   "cidade": "Jussara",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 10/2026",
+   "objeto": "AQUISIÇÃO DE INSUMOS E MATERIAIS HOSPITALARES.",
+   "valor": null,
+   "prazo": "2026-12-18",
+   "link": "https://pncp.gov.br/app/editais/02922128000138/2026/47",
+   "visto_em": "2026-12-04T16:15",
    "novo_em": "2026-12-04"
   },
   {
