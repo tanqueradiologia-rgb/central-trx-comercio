@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T09:48",
+ "gerado": "2026-12-04T06:03",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 343,
-   "visto_em": "2026-12-03"
+   "vezes": 362,
+   "visto_em": "2026-12-04"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 78,
-   "visto_em": "2026-12-03"
+   "vezes": 81,
+   "visto_em": "2026-12-04"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 27,
-   "visto_em": "2026-12-02"
+   "vezes": 28,
+   "visto_em": "2026-12-04"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 5,
-   "visto_em": "2026-12-03"
+   "vezes": 6,
+   "visto_em": "2026-12-04"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 73,
-   "visto_em": "2026-12-03"
+   "vezes": 74,
+   "visto_em": "2026-12-04"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 40,
-   "visto_em": "2026-12-03"
+   "vezes": 44,
+   "visto_em": "2026-12-04"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -634,72 +634,14 @@
    ]
   },
   {
-   "dominio": "pregaobanrisul.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "ignorar",
-   "primeira_vez": "2026-11-13",
-   "visto_em": "2026-12-03",
-   "vezes": 6,
-   "exemplos": [
-    {
-     "edital": "Edital nº 0030/2026",
-     "orgao": "MUNICIPIO DE CANDIDO GODOI",
-     "cidade": "Cândido Godói",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
-     "visto_em": "2026-11-13"
-    },
-    {
-     "edital": "Edital nº 0277/2026",
-     "orgao": "MUNICIPIO DE CANOAS",
-     "cidade": "Canoas",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/88577416000118/2026/232",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0277_2026/359419",
-     "visto_em": "2026-11-16"
-    },
-    {
-     "edital": "Edital nº 0074/2026",
-     "orgao": "MUNICIPIO DE INDEPENDENCIA",
-     "cidade": "Independência",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
-     "visto_em": "2026-11-17"
-    },
-    {
-     "edital": "Edital nº 0074/2026",
-     "orgao": "MUNICIPIO DE INDEPENDENCIA",
-     "cidade": "Independência",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
-     "visto_em": "2026-11-18"
-    },
-    {
-     "edital": "Edital nº 0030/2026",
-     "orgao": "MUNICIPIO DE CANDIDO GODOI",
-     "cidade": "Cândido Godói",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
-     "visto_em": "2026-11-19"
-    }
-   ],
-   "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
    "dominio": "portaldecompras.recife.pe.gov.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-12",
-   "visto_em": "2026-11-17",
-   "vezes": 5,
+   "visto_em": "2026-12-04",
+   "vezes": 7,
    "exemplos": [
     {
      "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
@@ -748,6 +690,64 @@
     }
    ],
    "nota": "Recife/PE, ~2.100 km do DF: frete come a margem de descartavel. Decisao do Marcos em 15/11/2026: ignorar."
+  },
+  {
+   "dominio": "pregaobanrisul.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "ignorar",
+   "primeira_vez": "2026-11-13",
+   "visto_em": "2026-12-04",
+   "vezes": 7,
+   "exemplos": [
+    {
+     "edital": "Edital nº 0030/2026",
+     "orgao": "MUNICIPIO DE CANDIDO GODOI",
+     "cidade": "Cândido Godói",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
+     "visto_em": "2026-11-13"
+    },
+    {
+     "edital": "Edital nº 0277/2026",
+     "orgao": "MUNICIPIO DE CANOAS",
+     "cidade": "Canoas",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/88577416000118/2026/232",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0277_2026/359419",
+     "visto_em": "2026-11-16"
+    },
+    {
+     "edital": "Edital nº 0074/2026",
+     "orgao": "MUNICIPIO DE INDEPENDENCIA",
+     "cidade": "Independência",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
+     "visto_em": "2026-11-17"
+    },
+    {
+     "edital": "Edital nº 0074/2026",
+     "orgao": "MUNICIPIO DE INDEPENDENCIA",
+     "cidade": "Independência",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
+     "visto_em": "2026-11-18"
+    },
+    {
+     "edital": "Edital nº 0030/2026",
+     "orgao": "MUNICIPIO DE CANDIDO GODOI",
+     "cidade": "Cândido Godói",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
+     "visto_em": "2026-11-19"
+    }
+   ],
+   "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
    "dominio": "189.112.90.177",
@@ -1443,13 +1443,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 960,
-  "com_origem": 747,
-  "sem_origem": 213,
-  "rodadas": 24,
-  "ultima_rodada": "2026-12-03T09:48",
+  "editais_lidos": 1000,
+  "com_origem": 779,
+  "sem_origem": 221,
+  "rodadas": 25,
+  "ultima_rodada": "2026-12-04T06:03",
   "campos_usados": {
-   "link_sistema_origem": 29
+   "link_sistema_origem": 32
   }
  }
 }

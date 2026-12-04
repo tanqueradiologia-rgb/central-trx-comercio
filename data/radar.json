@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T09:43",
+ "gerado": "2026-12-04T05:57",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -525,6 +525,20 @@
    "novo_em": "2026-12-02"
   },
   {
+   "id": "11315213000129-1-000045/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE",
+   "cidade": "Santa Helena de Goiás",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 33/2026",
+   "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COPA, COZINHA E DESCARTÁVEIS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+   "valor": null,
+   "prazo": "2026-12-11",
+   "link": "https://pncp.gov.br/app/editais/11315213000129/2026/45",
+   "visto_em": "2026-12-04T05:57",
+   "novo_em": "2026-12-04"
+  },
+  {
    "id": "00394700000108-1-000483/2026",
    "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
    "cidade": "Brasília",
@@ -553,6 +567,20 @@
    "novo_em": "2026-12-02"
   },
   {
+   "id": "00097857000171-1-000158/2026",
+   "orgao": "MUNICIPIO DE SANTO ANTONIO DO DESCOBERTO",
+   "cidade": "Santo Antônio do Descoberto",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 41/2026",
+   "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE\nLIMPEZA, HIGIENE E DESCARTÁVEIS PARA ATENDER ÀS DEMANDAS DA PREFEITURA MUNICIPAL, SECRETARIAS E\nDOS FUNDOS MUNICIPAIS DE SANTO ANTÔNIO DO DESCOBERTO - GO",
+   "valor": null,
+   "prazo": "2026-12-14",
+   "link": "https://pncp.gov.br/app/editais/00097857000171/2026/158",
+   "visto_em": "2026-12-04T05:57",
+   "novo_em": "2026-12-04"
+  },
+  {
    "id": "10791831000182-1-000050/2026",
    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE BRASILIA",
    "cidade": "Brasília",
@@ -561,7 +589,7 @@
    "edital": "Edital nº 33/2026",
    "objeto": "Aquisição de materiais de limpeza, higiene e descartáveis.",
    "valor": null,
-   "prazo": "2026-12-15",
+   "prazo": "2026-12-16",
    "link": "https://pncp.gov.br/app/editais/10791831000182/2026/50",
    "visto_em": "2026-12-03T09:43",
    "novo_em": "2026-12-03"
@@ -581,6 +609,20 @@
    "novo_em": "2026-12-02"
   },
   {
+   "id": "15126437000305-1-004990/2026",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 179/2026",
+   "objeto": "Registro de Preços para a aquisição de materiais do grupo 36 - material hospitalar (instrumentais cirúrgicos - ortopedia), a fim de atender às necessidades do Hospital da Clínicas da UFG/Ebserh (HC-UFG), Unidade Gestora (UG) 155904, pertencente à Rede da Empresa Brasileira de Serviços Hospitalares (Rede Ebserh), por um período de 12 (doze) meses, conforme especificações e demais condições estabelecidas neste instrumento.",
+   "valor": null,
+   "prazo": "2026-12-16",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4990",
+   "visto_em": "2026-12-04T05:57",
+   "novo_em": "2026-12-04"
+  },
+  {
    "id": "01067479000146-1-000270/2026",
    "orgao": "MUNICIPIO DE ANAPOLIS",
    "cidade": "Anápolis",
@@ -593,6 +635,20 @@
    "link": "https://pncp.gov.br/app/editais/01067479000146/2026/270",
    "visto_em": "2026-12-02T09:58",
    "novo_em": "2026-12-02"
+  },
+  {
+   "id": "15126437000305-1-005010/2026",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 185/2026",
+   "objeto": "Registro de Preços para a aquisição de materiais químicos e regentes (grupo 11) e materiais de laboratório (grupo 35), a fim de atender às necessidades do Hospital da Clínicas da UFG/Ebserh (HC-UFG), Unidade Gestora (UG) 155904, pertencente à Rede da Empresa Brasileira de Serviços Hospitalares (Rede Ebserh), por um período de 12 (doze) meses, conforme especificações e demais condições estabelecidas neste instrumento.",
+   "valor": null,
+   "prazo": "2026-12-17",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5010",
+   "visto_em": "2026-12-04T05:57",
+   "novo_em": "2026-12-04"
   },
   {
    "id": "01179647000195-1-000414/2026",
