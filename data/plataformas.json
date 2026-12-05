@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T16:21",
+ "gerado": "2026-12-05T15:56",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 383,
-   "visto_em": "2026-12-04"
+   "vezes": 391,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 84,
-   "visto_em": "2026-12-04"
+   "vezes": 86,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 31,
-   "visto_em": "2026-12-04"
+   "vezes": 32,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 7,
-   "visto_em": "2026-12-04"
+   "vezes": 8,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 14,
-   "visto_em": "2026-11-30"
+   "vezes": 15,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 74,
-   "visto_em": "2026-12-04"
+   "vezes": 80,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 45,
-   "visto_em": "2026-12-04"
+   "vezes": 50,
+   "visto_em": "2026-12-05"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -411,8 +411,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-17",
-   "visto_em": "2026-11-22",
-   "vezes": 12,
+   "visto_em": "2026-12-05",
+   "vezes": 13,
    "exemplos": [
     {
      "edital": "Aviso de Contratação Direta nº (20475) | 37-0/2026",
@@ -1283,6 +1283,36 @@
    ]
   },
   {
+   "dominio": "tocosdomoji.mg.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-04",
+   "visto_em": "2026-12-05",
+   "vezes": 2,
+   "exemplos": [
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-04"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-05"
+    }
+   ]
+  },
+  {
    "dominio": "177.39.199.170",
    "nome": "",
    "tipo": "a classificar",
@@ -1449,37 +1479,17 @@
      "visto_em": "2026-11-19"
     }
    ]
-  },
-  {
-   "dominio": "tocosdomoji.mg.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-04",
-   "visto_em": "2026-12-04",
-   "vezes": 1,
-   "exemplos": [
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-04"
-    }
-   ]
   }
  ],
  "estatistica": {
-  "editais_lidos": 1040,
-  "com_origem": 812,
-  "sem_origem": 228,
-  "rodadas": 26,
-  "ultima_rodada": "2026-12-04T16:21",
+  "editais_lidos": 1080,
+  "com_origem": 838,
+  "sem_origem": 242,
+  "rodadas": 27,
+  "ultima_rodada": "2026-12-05T15:56",
   "campos_usados": {
-   "link_sistema_origem": 33
+   "link_sistema_origem": 25,
+   "link_processo_eletronico (varredura)": 1
   }
  }
 }
