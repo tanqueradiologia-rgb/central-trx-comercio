@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T14:45",
+ "gerado": "2026-12-06T15:46",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -439,6 +439,20 @@
    "link": "https://pncp.gov.br/app/editais/35840659000130/2026/105",
    "visto_em": "2026-12-02T05:05",
    "novo_em": "2026-12-02"
+  },
+  {
+   "id": "00163147000100-1-000103/2026",
+   "orgao": "MUNICIPIO DE ARAGUAPAZ",
+   "cidade": "Araguapaz",
+   "uf": "GO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 7622/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MOCHILAS PARA USO EM ATENDIMENTOS DE URGÊNCIA, EMERGÊNCIA E PRÉ HOSPITALAR",
+   "valor": null,
+   "prazo": "2026-12-10",
+   "link": "https://pncp.gov.br/app/editais/00163147000100/2026/103",
+   "visto_em": "2026-12-06T15:46",
+   "novo_em": "2026-12-06"
   },
   {
    "id": "86743457000101-1-000025/2026",
