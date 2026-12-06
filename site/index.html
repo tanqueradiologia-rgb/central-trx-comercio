@@ -78,6 +78,8 @@ a{color:var(--accent)}
 </header>
 <main>
   <section class="pane" id="pane-visao" hidden>
+    <div class="card"><h2>Tarefas da equipe</h2><div id="v-tarefas" class="vazio">Nenhuma tarefa enviada.</div>
+      <p class="meta">Tarefas enviadas pelo Marcos. O registro e o fechamento ficam no painel da Oficina.</p></div>
     <div class="card"><h2>A empresa</h2><div class="info" id="v-empresa"></div></div>
     <div class="card"><h2>Quem acessa esta central</h2><p id="v-acessos"></p>
       <p class="meta">Acesso restrito a Marcos, Carla e Wagner desde 02/12/2026. Quem precisar de algo da Comércio fala com um dos três.</p></div>
@@ -238,6 +240,10 @@ if((P.entes||[]).length){
       +'<td class="meta">'+esc(e.onde||"")+'</td><td class="meta">'+esc(e.entrada||"")+'</td></tr>').join("")
     +'</tbody></table></div>';
 }
+const T=D.tarefas||[];
+if(T.length){ $("#v-tarefas").classList.remove("vazio");
+  $("#v-tarefas").innerHTML=T.map(x=>'<div style="margin-bottom:12px"><p><b>Para '+esc(x.para)+':</b> '+esc(x.titulo)+' <span class="st-A">'+esc(x.situacao||"")+'</span> <span class="meta">enviada em '+brData(x.enviada)+'</span></p><ol>'
+    +(x.passos||[]).map(p=>'<li>'+esc(p)+'</li>').join("")+'</ol>'+(x.nota?'<p class="meta">'+esc(x.nota)+'</p>':'')+'</div>').join(""); }
 const TABS=["visao","documentos","comprovantes","licitacoes","plataformas"];
 function show(t){ if(!TABS.includes(t)) t="visao";
   TABS.forEach(x=>{ document.getElementById("pane-"+x).hidden=x!==t;

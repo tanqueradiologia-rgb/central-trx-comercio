@@ -36,5 +36,22 @@
     "instrucao": "Envie cada comprovante (nota de compra, pagamento, frete) para a pasta do Drive abaixo, com o nome AAAA-MM-DD_descricao.pdf. A área de upload direto pela Central entra na próxima fase.",
     "pasta": "https://drive.google.com/drive/folders/17tmhkx6QGzJ6pik47iipRxHuwte01LuT"
   },
-  "licitacoes": []
+  "licitacoes": [],
+  "tarefas": [
+    {
+      "id": "trxcom-cadastro-grupo-elfa",
+      "para": "Wagner",
+      "titulo": "Grupo Elfa: cadastro de cliente novo da TRX Comércio (CNPJ 69.495.037/0001-34)",
+      "situacao": "AGUARDANDO ALVARÁ",
+      "enviada": "2026-12-06",
+      "passos": [
+        "Acompanhar com a arquiteta e a VISA-DF a emissão do alvará sanitário da sala 204. Anotar o número do protocolo e a data prevista e passar ao Marcos.",
+        "Saiu o alvará: avisar o Marcos e salvar o PDF no REPOSITORIO TRX COMERCIO, pasta 03.",
+        "Entrar no Portal do Cliente do Grupo Elfa e iniciar cadastro de CLIENTE NOVO com o e-mail trxcomercio_hospitalar@gmail.com. Não usar nem alterar o cadastro antigo da TRX Diagnóstico.",
+        "Com a tela de cliente novo aberta, chamar o Claude para ler a página e anotar a lista de documentos exigidos. Senha, código e envio final são de quem está logado.",
+        "Pronto quando chegar o e-mail da Elfa aprovando o cadastro da TRX COMERCIO DE PRODUTOS HOSPITALARES LTDA, sem documento vencido. Quem confirma é o Marcos."
+      ],
+      "nota": "Roteiro completo no Google Doc TRXCOM_Roteiro_Wagner_pendencias_2026-12-02, item 3 (pasta 10 - Governanca e decisoes)."
+    }
+  ]
 }
