@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T15:56",
+ "gerado": "2026-12-06T14:51",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 391,
-   "visto_em": "2026-12-05"
+   "vezes": 410,
+   "visto_em": "2026-12-06"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 86,
-   "visto_em": "2026-12-05"
+   "vezes": 87,
+   "visto_em": "2026-12-06"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 32,
-   "visto_em": "2026-12-05"
+   "vezes": 35,
+   "visto_em": "2026-12-06"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 8,
-   "visto_em": "2026-12-05"
+   "vezes": 9,
+   "visto_em": "2026-12-06"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 80,
-   "visto_em": "2026-12-05"
+   "vezes": 87,
+   "visto_em": "2026-12-06"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 52,
-   "visto_em": "2026-12-02"
+   "vezes": 54,
+   "visto_em": "2026-12-06"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -964,6 +964,45 @@
    ]
   },
   {
+   "dominio": "compras.campogrande.ms.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-26",
+   "visto_em": "2026-12-06",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 194/2026",
+     "orgao": "MUNICIPIO DE CAMPO GRANDE",
+     "cidade": "Campo Grande",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501509000106/2026/224",
+     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/496/dados-edital",
+     "visto_em": "2026-11-26"
+    },
+    {
+     "edital": "Edital nº 211/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo Grande",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
+     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
+     "visto_em": "2026-12-04"
+    },
+    {
+     "edital": "Edital nº 211/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo Grande",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
+     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
+     "visto_em": "2026-12-06"
+    }
+   ]
+  },
+  {
    "dominio": "jacutinga.mg.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1042,6 +1081,45 @@
    ]
   },
   {
+   "dominio": "tocosdomoji.mg.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-04",
+   "visto_em": "2026-12-06",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-04"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-05"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-06"
+    }
+   ]
+  },
+  {
    "dominio": "aracajucompras.se.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1099,36 +1177,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/46523015000135/2026/491",
      "url_origem": "https://compras.barueri.sp.gov.br/Default.aspx",
      "visto_em": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "dominio": "compras.campogrande.ms.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-26",
-   "visto_em": "2026-12-04",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 194/2026",
-     "orgao": "MUNICIPIO DE CAMPO GRANDE",
-     "cidade": "Campo Grande",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501509000106/2026/224",
-     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/496/dados-edital",
-     "visto_em": "2026-11-26"
-    },
-    {
-     "edital": "Edital nº 211/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo Grande",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
-     "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
-     "visto_em": "2026-12-04"
     }
    ]
   },
@@ -1279,36 +1327,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/45195963000126/2026/36",
      "url_origem": "http://www.pregaoareiassp.com.br",
      "visto_em": "2026-11-24"
-    }
-   ]
-  },
-  {
-   "dominio": "tocosdomoji.mg.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-04",
-   "visto_em": "2026-12-05",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-04"
-    },
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-05"
     }
    ]
   },
@@ -1482,14 +1500,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1080,
-  "com_origem": 838,
-  "sem_origem": 242,
-  "rodadas": 27,
-  "ultima_rodada": "2026-12-05T15:56",
+  "editais_lidos": 1120,
+  "com_origem": 873,
+  "sem_origem": 247,
+  "rodadas": 28,
+  "ultima_rodada": "2026-12-06T14:51",
   "campos_usados": {
-   "link_sistema_origem": 25,
-   "link_processo_eletronico (varredura)": 1
+   "link_sistema_origem": 35
   }
  }
 }
