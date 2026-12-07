@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T15:46",
+ "gerado": "2026-12-07T20:53",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -693,6 +693,20 @@
    "novo_em": "2026-12-04"
   },
   {
+   "id": "01131010000129-1-000077/2026",
+   "orgao": "MUNICIPIO DE OUVIDOR",
+   "cidade": "Ouvidor",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 074/2026",
+   "objeto": "Registro de Preços para futura e eventual aquisição de insumos médico-hospitalares e correlatos, visando atender a demanda da Secretaria Municipal de Saúde e Saneamento para os próximos 12 (doze) meses.",
+   "valor": null,
+   "prazo": "2026-12-18",
+   "link": "https://pncp.gov.br/app/editais/01131010000129/2026/77",
+   "visto_em": "2026-12-07T20:53",
+   "novo_em": "2026-12-07"
+  },
+  {
    "id": "01179647000195-1-000414/2026",
    "orgao": "MUNICIPIO DE PIRACANJUBA",
    "cidade": "Piracanjuba",
@@ -705,6 +719,20 @@
    "link": "https://pncp.gov.br/app/editais/01179647000195/2026/414",
    "visto_em": "2026-11-22T14:54",
    "novo_em": "2026-11-22"
+  },
+  {
+   "id": "00394429000100-1-003286/2026",
+   "orgao": "COMANDO DA AERONAUTICA",
+   "cidade": "Anápolis",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 315/2026",
+   "objeto": "Registro de preços para eventual aquisição de materiais de consumo -  Material Hospitalar, a fim de atender as demandas da Base Aérea de Anápolis",
+   "valor": null,
+   "prazo": "2027-01-15",
+   "link": "https://pncp.gov.br/app/editais/00394429000100/2026/3286",
+   "visto_em": "2026-12-07T20:53",
+   "novo_em": "2026-12-07"
   }
  ]
 }

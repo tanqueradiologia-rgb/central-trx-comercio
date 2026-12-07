@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T15:52",
+ "gerado": "2026-12-07T20:59",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 429,
-   "visto_em": "2026-12-06"
+   "vezes": 434,
+   "visto_em": "2026-12-07"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 88,
-   "visto_em": "2026-12-06"
+   "vezes": 91,
+   "visto_em": "2026-12-07"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 38,
-   "visto_em": "2026-12-06"
+   "vezes": 39,
+   "visto_em": "2026-12-07"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 10,
-   "visto_em": "2026-12-06"
+   "vezes": 12,
+   "visto_em": "2026-12-07"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 94,
-   "visto_em": "2026-12-06"
+   "vezes": 103,
+   "visto_em": "2026-12-07"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 50,
-   "visto_em": "2026-12-05"
+   "vezes": 52,
+   "visto_em": "2026-12-07"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -411,8 +411,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-17",
-   "visto_em": "2026-12-05",
-   "vezes": 13,
+   "visto_em": "2026-12-07",
+   "vezes": 14,
    "exemplos": [
     {
      "edital": "Aviso de Contratação Direta nº (20475) | 37-0/2026",
@@ -750,6 +750,63 @@
    "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
+   "dominio": "tocosdomoji.mg.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-04",
+   "visto_em": "2026-12-07",
+   "vezes": 5,
+   "exemplos": [
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-04"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-05"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-06"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-06"
+    },
+    {
+     "edital": "Edital nº 59/2026",
+     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
+     "cidade": "Tocos do Moji",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
+     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
+     "visto_em": "2026-12-07"
+    }
+   ]
+  },
+  {
    "dominio": "189.112.90.177",
    "nome": "",
    "tipo": "a classificar",
@@ -891,54 +948,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
      "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
      "visto_em": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "dominio": "tocosdomoji.mg.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-04",
-   "visto_em": "2026-12-06",
-   "vezes": 4,
-   "exemplos": [
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-04"
-    },
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-05"
-    },
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-06"
-    },
-    {
-     "edital": "Edital nº 59/2026",
-     "orgao": "MUNICIPIO DE TOCOS DO MOJI",
-     "cidade": "Tocos do Moji",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/01601656000122/2026/189",
-     "url_origem": "https://tocosdomoji.mg.gov.br/licitacoes-publicadas/",
-     "visto_em": "2026-12-06"
     }
    ]
   },
@@ -1370,6 +1379,27 @@
    ]
   },
   {
+   "dominio": "177.39.83.130",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-07",
+   "visto_em": "2026-12-07",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 20/2026",
+     "orgao": "MUNICIPIO DE PARISI",
+     "cidade": "Parisi",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/59858134000190/2026/29",
+     "url_origem": "http://177.39.83.130:8079/comprasedital/",
+     "visto_em": "2026-12-07"
+    }
+   ]
+  },
+  {
    "dominio": "200.95.195.86",
    "nome": "",
    "tipo": "a classificar",
@@ -1515,16 +1545,38 @@
      "visto_em": "2026-11-19"
     }
    ]
+  },
+  {
+   "dominio": "transparencia.herculandia.sp.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-07",
+   "visto_em": "2026-12-07",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 35/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/349",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
+     "visto_em": "2026-12-07"
+    }
+   ]
   }
  ],
  "estatistica": {
-  "editais_lidos": 1160,
-  "com_origem": 908,
-  "sem_origem": 252,
-  "rodadas": 29,
-  "ultima_rodada": "2026-12-06T15:52",
+  "editais_lidos": 1200,
+  "com_origem": 934,
+  "sem_origem": 266,
+  "rodadas": 30,
+  "ultima_rodada": "2026-12-07T20:59",
   "campos_usados": {
-   "link_sistema_origem": 35
+   "link_sistema_origem": 25,
+   "link_processo_eletronico (varredura)": 1
   }
  }
 }
