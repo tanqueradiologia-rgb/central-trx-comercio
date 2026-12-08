@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T20:59",
+ "gerado": "2026-12-08T19:04",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 434,
-   "visto_em": "2026-12-07"
+   "vezes": 453,
+   "visto_em": "2026-12-08"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 91,
-   "visto_em": "2026-12-07"
+   "vezes": 94,
+   "visto_em": "2026-12-08"
   },
   {
    "dominio": "bionexo.com",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 12,
-   "visto_em": "2026-12-07"
+   "vezes": 13,
+   "visto_em": "2026-12-08"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 103,
-   "visto_em": "2026-12-07"
+   "vezes": 108,
+   "visto_em": "2026-12-08"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 52,
-   "visto_em": "2026-12-07"
+   "vezes": 53,
+   "visto_em": "2026-12-08"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -468,8 +468,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-03",
-   "vezes": 9,
+   "visto_em": "2026-12-08",
+   "vezes": 10,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -515,6 +515,63 @@
      "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
      "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
      "visto_em": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "dominio": "comprasbr.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-19",
+   "visto_em": "2026-12-08",
+   "vezes": 9,
+   "exemplos": [
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-19"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-21"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº 041/2026",
+     "orgao": "MUNICIPIO DE SERRO",
+     "cidade": "Serro",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/18303271000181/2026/250",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50002",
+     "visto_em": "2026-11-25"
     }
    ]
   },
@@ -575,63 +632,6 @@
     }
    ],
    "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
-   "dominio": "comprasbr.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-02",
-   "vezes": 8,
-   "exemplos": [
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-19"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-21"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº 041/2026",
-     "orgao": "MUNICIPIO DE SERRO",
-     "cidade": "Serro",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/18303271000181/2026/250",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50002",
-     "visto_em": "2026-11-25"
-    }
-   ]
   },
   {
    "dominio": "portaldecompras.recife.pe.gov.br",
@@ -1547,6 +1547,27 @@
    ]
   },
   {
+   "dominio": "transparencia-ocmblue.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-08",
+   "visto_em": "2026-12-08",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 9/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Douradina",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
+     "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
+     "visto_em": "2026-12-08"
+    }
+   ]
+  },
+  {
    "dominio": "transparencia.herculandia.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1569,14 +1590,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1200,
-  "com_origem": 934,
-  "sem_origem": 266,
-  "rodadas": 30,
-  "ultima_rodada": "2026-12-07T20:59",
+  "editais_lidos": 1240,
+  "com_origem": 966,
+  "sem_origem": 274,
+  "rodadas": 31,
+  "ultima_rodada": "2026-12-08T19:04",
   "campos_usados": {
-   "link_sistema_origem": 25,
-   "link_processo_eletronico (varredura)": 1
+   "link_sistema_origem": 32
   }
  }
 }
