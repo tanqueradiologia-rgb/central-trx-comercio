@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T22:05",
+ "gerado": "2026-12-11T00:44",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 471,
-   "visto_em": "2026-12-09"
+   "vezes": 482,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -48,8 +48,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 12,
-   "visto_em": "2026-12-09"
+   "vezes": 13,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "bll.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 96,
-   "visto_em": "2026-12-09"
+   "vezes": 99,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 41,
-   "visto_em": "2026-12-09"
+   "vezes": 45,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 14,
-   "visto_em": "2026-12-09"
+   "vezes": 15,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 111,
-   "visto_em": "2026-12-09"
+   "vezes": 116,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 54,
-   "visto_em": "2026-12-09"
+   "vezes": 57,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 56,
-   "visto_em": "2026-12-06"
+   "vezes": 57,
+   "visto_em": "2026-12-11"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -411,8 +411,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-17",
-   "visto_em": "2026-12-07",
-   "vezes": 14,
+   "visto_em": "2026-12-11",
+   "vezes": 15,
    "exemplos": [
     {
      "edital": "Aviso de Contratação Direta nº (20475) | 37-0/2026",
@@ -468,8 +468,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-09",
-   "vezes": 10,
+   "visto_em": "2026-12-11",
+   "vezes": 11,
    "exemplos": [
     {
      "edital": "Edital nº 037/2026",
@@ -1147,6 +1147,45 @@
    ]
   },
   {
+   "dominio": "transparencia-ocmblue.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-08",
+   "visto_em": "2026-12-11",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 9/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Douradina",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
+     "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "edital": "Edital nº 9/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Douradina",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
+     "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 9/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Douradina",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
+     "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
+     "visto_em": "2026-12-11"
+    }
+   ]
+  },
+  {
    "dominio": "aracajucompras.se.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1388,36 +1427,6 @@
    ]
   },
   {
-   "dominio": "transparencia-ocmblue.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-08",
-   "visto_em": "2026-12-09",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 9/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Douradina",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
-     "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
-     "visto_em": "2026-12-08"
-    },
-    {
-     "edital": "Edital nº 9/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Douradina",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
-     "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
-     "visto_em": "2026-12-09"
-    }
-   ]
-  },
-  {
    "dominio": "177.39.199.170",
    "nome": "",
    "tipo": "a classificar",
@@ -1629,13 +1638,14 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1280,
-  "com_origem": 999,
-  "sem_origem": 281,
-  "rodadas": 32,
-  "ultima_rodada": "2026-12-09T22:05",
+  "editais_lidos": 1320,
+  "com_origem": 1031,
+  "sem_origem": 289,
+  "rodadas": 33,
+  "ultima_rodada": "2026-12-11T00:44",
   "campos_usados": {
-   "link_sistema_origem": 33
+   "link_sistema_origem": 31,
+   "link_processo_eletronico (varredura)": 1
   }
  }
 }

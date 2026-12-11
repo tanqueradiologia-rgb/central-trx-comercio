@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T21:59",
+ "gerado": "2026-12-11T00:38",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -595,6 +595,20 @@
    "novo_em": "2026-12-04"
   },
   {
+   "id": "14667287000112-1-000072/2026",
+   "orgao": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE BURITI ALEGRE",
+   "cidade": "Buriti Alegre",
+   "uf": "GO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº (7176) | 7858-0/2026",
+   "objeto": "SOLICITA COMPRA DE LUVA DE PROCEDIMENTO",
+   "valor": null,
+   "prazo": "2026-12-15",
+   "link": "https://pncp.gov.br/app/editais/14667287000112/2026/72",
+   "visto_em": "2026-12-11T00:38",
+   "novo_em": "2026-12-11"
+  },
+  {
    "id": "10791831000182-1-000050/2026",
    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE BRASILIA",
    "cidade": "Brasília",
@@ -719,6 +733,48 @@
    "link": "https://pncp.gov.br/app/editais/01179647000195/2026/414",
    "visto_em": "2026-11-22T14:54",
    "novo_em": "2026-11-22"
+  },
+  {
+   "id": "00097857000171-1-000162/2026",
+   "orgao": "MUNICIPIO DE SANTO ANTONIO DO DESCOBERTO",
+   "cidade": "Santo Antônio do Descoberto",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 41/2026",
+   "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE\nLIMPEZA, HIGIENE E DESCARTÁVEIS PARA ATENDER ÀS DEMANDAS DA PREFEITURA MUNICIPAL, SECRETARIAS E\nDOS FUNDOS MUNICIPAIS DE SANTO ANTÔNIO DO DESCOBERTO - GO",
+   "valor": null,
+   "prazo": "2026-12-23",
+   "link": "https://pncp.gov.br/app/editais/00097857000171/2026/162",
+   "visto_em": "2026-12-11T00:38",
+   "novo_em": "2026-12-11"
+  },
+  {
+   "id": "00394494010441-1-000606/2026",
+   "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 229/2026",
+   "objeto": "Aquisição de  materiais de Atendimento Pré-Hospitalar (APH), a fim de atender necessidades da Polícia Rodoviária Federal",
+   "valor": null,
+   "prazo": "2026-12-23",
+   "link": "https://pncp.gov.br/app/editais/00394494010441/2026/606",
+   "visto_em": "2026-12-11T00:38",
+   "novo_em": "2026-12-11"
+  },
+  {
+   "id": "00394700000108-1-000495/2026",
+   "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 293/2026",
+   "objeto": "Aquisição regular de CATETERES  e SONDAS, em sistema de registro de preços, para atender às necessidades da Secretaria de Saúde – DF, conforme especificações e quantitativos constantes no Anexo I do Edital.",
+   "valor": null,
+   "prazo": "2026-12-23",
+   "link": "https://pncp.gov.br/app/editais/00394700000108/2026/495",
+   "visto_em": "2026-12-11T00:38",
+   "novo_em": "2026-12-11"
   },
   {
    "id": "00394429000100-1-003286/2026",
