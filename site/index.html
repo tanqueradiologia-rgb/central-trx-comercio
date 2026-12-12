@@ -197,12 +197,12 @@ if((R.itens||[]).length){
   $("#n-lic").textContent=abertos.length||"";
   $("#l-lista").classList.remove("vazio");
   $("#l-lista").innerHTML='<div class="tbl"><table><thead><tr><th>Prazo</th><th>Órgão</th><th>Objeto</th><th>Valor</th><th>Modalidade</th><th></th></tr></thead><tbody>'
-    +R.itens.map(i=>'<tr'+(i.novo_em===D.gerado.slice(0,10)?' style="background:var(--accent-soft)"':'')+'><td class="mono">'+brData(i.prazo)+'</td>'
+    +abertos.map(i=>'<tr'+(i.novo_em===D.gerado.slice(0,10)?' style="background:var(--accent-soft)"':'')+'><td class="mono">'+brData(i.prazo)+'</td>'
       +'<td><b>'+esc(i.orgao)+'</b><div class="meta">'+esc([i.cidade,i.uf].filter(Boolean).join(" · "))+'</div></td>'
       +'<td class="meta">'+esc((i.objeto||"").slice(0,220))+'</td>'
       +'<td class="mono">'+brValor(i.valor)+'</td><td class="meta">'+esc(i.modalidade||"—")+'</td>'
       +'<td>'+(i.link?'<a href="'+esc(i.link)+'" target="_blank" rel="noopener">PNCP ↗</a>':'')+'</td></tr>').join("")
-    +'</tbody></table></div><p class="meta">Linha destacada entrou hoje. Quem decide participar é o Marcos; o Wagner prepara a proposta.</p>';
+    +'</tbody></table></div><p class="meta">Linha destacada entrou hoje. Quem decide participar é o Marcos; o Wagner prepara a proposta.'+((R.itens.length-abertos.length)?' '+(R.itens.length-abertos.length)+' edital(is) com prazo vencido ficam fora da lista.':'')+'</p>';
 }
 const P=D.plataformas||{conhecidas:[],entes:[],novas:[],estatistica:{}};
 const PE=P.estatistica||{};

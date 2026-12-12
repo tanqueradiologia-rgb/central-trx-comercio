@@ -22,11 +22,11 @@ documento pertence às duas empresas.
    gravando na pasta do Drive e registrando numa planilha).
 2. Planilhas Google como fonte (documentos e licitações), lidas por conta de
    serviço, no padrão da Central de laudos.
-3. Radar de licitações de produtos hospitalares.
+Feito: o radar de licitações de produtos hospitalares já roda (dados em `data/radar.json` e `data/plataformas.json`).
 
 ## Acesso
 
 Desde 02/12/2026 a central é só de Marcos, Carla e Wagner (decisão do Marcos).
-A senha anterior circulou com Natália, Ana Carolina e os sócios, então a troca do
-segredo `CENTRAL_SENHA` no GitHub é obrigatória para o restritivo valer; o Marcos
-troca e repassa a nova senha só aos três.
+Em 12/12/2026 o Marcos decidiu não trocar a senha: ela circulou com poucas
+pessoas. Se um dia for preciso restringir, basta trocar o segredo `CENTRAL_SENHA`
+no GitHub e rodar a publicação de novo.
