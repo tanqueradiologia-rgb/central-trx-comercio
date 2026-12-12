@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T00:35",
+ "gerado": "2026-12-12T00:48",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 494,
+   "vezes": 504,
    "visto_em": "2026-12-12"
   },
   {
@@ -48,7 +48,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 14,
+   "vezes": 15,
    "visto_em": "2026-12-12"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 102,
+   "vezes": 104,
    "visto_em": "2026-12-12"
   },
   {
@@ -88,7 +88,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 52,
+   "vezes": 58,
    "visto_em": "2026-12-12"
   },
   {
@@ -99,7 +99,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 16,
+   "vezes": 19,
    "visto_em": "2026-12-12"
   },
   {
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 15,
-   "visto_em": "2026-12-05"
+   "vezes": 16,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,7 +121,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 120,
+   "vezes": 126,
    "visto_em": "2026-12-12"
   },
   {
@@ -150,7 +150,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 60,
+   "vezes": 62,
    "visto_em": "2026-12-12"
   },
   {
@@ -170,7 +170,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 58,
+   "vezes": 60,
    "visto_em": "2026-12-12"
   },
   {
@@ -469,7 +469,7 @@
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
    "visto_em": "2026-12-12",
-   "vezes": 12,
+   "vezes": 14,
    "exemplos": [
     {
      "edital": "Edital nº 037/2026",
@@ -1638,14 +1638,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1360,
-  "com_origem": 1065,
-  "sem_origem": 295,
-  "rodadas": 34,
-  "ultima_rodada": "2026-12-12T00:35",
+  "editais_lidos": 1400,
+  "com_origem": 1100,
+  "sem_origem": 300,
+  "rodadas": 35,
+  "ultima_rodada": "2026-12-12T00:48",
   "campos_usados": {
-   "link_sistema_origem": 33,
-   "link_processo_eletronico (varredura)": 1
+   "link_sistema_origem": 35
   }
  }
 }
