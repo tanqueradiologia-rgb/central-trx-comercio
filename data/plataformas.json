@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T00:48",
+ "gerado": "2026-12-12T01:20",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 504,
+   "vezes": 523,
    "visto_em": "2026-12-12"
   },
   {
@@ -48,7 +48,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 15,
+   "vezes": 16,
    "visto_em": "2026-12-12"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 104,
+   "vezes": 105,
    "visto_em": "2026-12-12"
   },
   {
@@ -88,7 +88,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 58,
+   "vezes": 61,
    "visto_em": "2026-12-12"
   },
   {
@@ -110,7 +110,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 16,
+   "vezes": 17,
    "visto_em": "2026-12-12"
   },
   {
@@ -121,7 +121,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 126,
+   "vezes": 131,
    "visto_em": "2026-12-12"
   },
   {
@@ -170,7 +170,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 60,
+   "vezes": 62,
    "visto_em": "2026-12-12"
   },
   {
@@ -469,7 +469,7 @@
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
    "visto_em": "2026-12-12",
-   "vezes": 14,
+   "vezes": 15,
    "exemplos": [
     {
      "edital": "Edital nº 037/2026",
@@ -525,8 +525,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-08",
-   "vezes": 10,
+   "visto_em": "2026-12-12",
+   "vezes": 11,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -1490,6 +1490,27 @@
    ]
   },
   {
+   "dominio": "licitacimlago.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-12",
+   "visto_em": "2026-12-12",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 022/2026",
+     "orgao": "CIMLAGO - CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DOS MUNICIPIOS DO LAGO DE FURNAS",
+     "cidade": "Alfenas",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/50387580000190/2026/15",
+     "url_origem": "http://www.licitacimlago.com.br",
+     "visto_em": "2026-12-12"
+    }
+   ]
+  },
+  {
    "dominio": "m2atecnologia.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1638,11 +1659,11 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1400,
-  "com_origem": 1100,
-  "sem_origem": 300,
-  "rodadas": 35,
-  "ultima_rodada": "2026-12-12T00:48",
+  "editais_lidos": 1440,
+  "com_origem": 1135,
+  "sem_origem": 305,
+  "rodadas": 36,
+  "ultima_rodada": "2026-12-12T01:20",
   "campos_usados": {
    "link_sistema_origem": 35
   }
