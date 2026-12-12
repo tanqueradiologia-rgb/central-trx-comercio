@@ -196,7 +196,9 @@ if((R.itens||[]).length){
   const abertos=R.itens.filter(i=>!i.prazo||i.prazo>=D.gerado.slice(0,10));
   $("#n-lic").textContent=abertos.length||"";
   $("#l-lista").classList.remove("vazio");
-  $("#l-lista").innerHTML='<div class="tbl"><table><thead><tr><th>Prazo</th><th>Órgão</th><th>Objeto</th><th>Valor</th><th>Modalidade</th><th></th></tr></thead><tbody>'
+  const docsTot=(D.documentos||[]).length, docsOk=(D.documentos||[]).filter(d=>String(d.st||"").toUpperCase()==="OK").length;
+  const avisoDocs=(docsTot&&docsOk<docsTot)?'<p class="meta" style="margin:0 0 8px"><b>Documentação: '+docsOk+' de '+docsTot+' documentos OK.</b> Enquanto faltar algum, a lista serve para acompanhar o mercado; a disputa só com a habilitação completa (aba Documentos).</p>':'';
+  $("#l-lista").innerHTML=avisoDocs+'<div class="tbl"><table><thead><tr><th>Prazo</th><th>Órgão</th><th>Objeto</th><th>Valor</th><th>Modalidade</th><th></th></tr></thead><tbody>'
     +abertos.map(i=>'<tr'+(i.novo_em===D.gerado.slice(0,10)?' style="background:var(--accent-soft)"':'')+'><td class="mono">'+brData(i.prazo)+'</td>'
       +'<td><b>'+esc(i.orgao)+'</b><div class="meta">'+esc([i.cidade,i.uf].filter(Boolean).join(" · "))+'</div></td>'
       +'<td class="meta">'+esc((i.objeto||"").slice(0,220))+'</td>'
