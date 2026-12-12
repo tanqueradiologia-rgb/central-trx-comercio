@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T00:44",
+ "gerado": "2026-12-12T00:35",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 482,
-   "visto_em": "2026-12-11"
+   "vezes": 494,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -48,8 +48,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 13,
-   "visto_em": "2026-12-11"
+   "vezes": 14,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "bll.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 99,
-   "visto_em": "2026-12-11"
+   "vezes": 102,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 45,
-   "visto_em": "2026-12-11"
+   "vezes": 52,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 15,
-   "visto_em": "2026-12-11"
+   "vezes": 16,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 116,
-   "visto_em": "2026-12-11"
+   "vezes": 120,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 57,
-   "visto_em": "2026-12-11"
+   "vezes": 60,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 57,
-   "visto_em": "2026-12-11"
+   "vezes": 58,
+   "visto_em": "2026-12-12"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -411,8 +411,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-17",
-   "visto_em": "2026-12-11",
-   "vezes": 15,
+   "visto_em": "2026-12-12",
+   "vezes": 16,
    "exemplos": [
     {
      "edital": "Aviso de Contratação Direta nº (20475) | 37-0/2026",
@@ -468,8 +468,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-11",
-   "vezes": 11,
+   "visto_em": "2026-12-12",
+   "vezes": 12,
    "exemplos": [
     {
      "edital": "Edital nº 037/2026",
@@ -1638,13 +1638,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1320,
-  "com_origem": 1031,
-  "sem_origem": 289,
-  "rodadas": 33,
-  "ultima_rodada": "2026-12-11T00:44",
+  "editais_lidos": 1360,
+  "com_origem": 1065,
+  "sem_origem": 295,
+  "rodadas": 34,
+  "ultima_rodada": "2026-12-12T00:35",
   "campos_usados": {
-   "link_sistema_origem": 31,
+   "link_sistema_origem": 33,
    "link_processo_eletronico (varredura)": 1
   }
  }

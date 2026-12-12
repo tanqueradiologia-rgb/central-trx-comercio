@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T00:38",
+ "gerado": "2026-12-12T00:30",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -677,6 +677,20 @@
    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5010",
    "visto_em": "2026-12-04T05:57",
    "novo_em": "2026-12-04"
+  },
+  {
+   "id": "01567601000143-1-000392/2026",
+   "orgao": "UNIVERSIDADE FEDERAL DE GOIAS",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 478/2026",
+   "objeto": "ÁLCOOL, ETÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO, INCOLOR, VOLÁTIL, TEOR ALCOÓLICO MÍNIMO DE 99,5°GL; LUVA, PROCEDIMENTO, CONFECCIONADA EM NITRÍLICA AZUL TAMANHO MÉDIO,\nCANO MÉDIO; LUVA, PROCEDIMENTO, CONFECCIONADA EM NITRÍLICA AZUL TAMANHO PEQUENO, CANO MÉDIO",
+   "valor": null,
+   "prazo": "2026-12-17",
+   "link": "https://pncp.gov.br/app/editais/01567601000143/2026/392",
+   "visto_em": "2026-12-12T00:30",
+   "novo_em": "2026-12-12"
   },
   {
    "id": "10514375000123-1-000008/2026",
