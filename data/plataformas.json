@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T01:20",
+ "gerado": "2026-12-12T23:12",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 523,
+   "vezes": 540,
    "visto_em": "2026-12-12"
   },
   {
@@ -48,7 +48,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 16,
+   "vezes": 17,
    "visto_em": "2026-12-12"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 105,
+   "vezes": 107,
    "visto_em": "2026-12-12"
   },
   {
@@ -88,7 +88,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 61,
+   "vezes": 65,
    "visto_em": "2026-12-12"
   },
   {
@@ -99,7 +99,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 19,
+   "vezes": 20,
    "visto_em": "2026-12-12"
   },
   {
@@ -110,7 +110,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 17,
+   "vezes": 18,
    "visto_em": "2026-12-12"
   },
   {
@@ -121,7 +121,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 131,
+   "vezes": 137,
    "visto_em": "2026-12-12"
   },
   {
@@ -170,7 +170,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 62,
+   "vezes": 63,
    "visto_em": "2026-12-12"
   },
   {
@@ -405,6 +405,63 @@
  ],
  "novas": [
   {
+   "dominio": "comprasbr.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-19",
+   "visto_em": "2026-12-12",
+   "vezes": 16,
+   "exemplos": [
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-19"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-21"
+    },
+    {
+     "edital": "Edital nº 037/2026",
+     "orgao": "MUNICIPIO DE CORGUINHO",
+     "cidade": "Corguinho",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº 041/2026",
+     "orgao": "MUNICIPIO DE SERRO",
+     "cidade": "Serro",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/18303271000181/2026/250",
+     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50002",
+     "visto_em": "2026-11-25"
+    }
+   ]
+  },
+  {
    "dominio": "megasofttransparencia.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -458,63 +515,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/10842697000100/2026/58",
      "url_origem": "https://palestinadegoias.megasofttransparencia.com.br/contratos-convenios-e-licitacoes/procedimentos-licitatorios?codigoDaLicitacao=4058",
      "visto_em": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "dominio": "comprasbr.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-12",
-   "vezes": 15,
-   "exemplos": [
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-19"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-21"
-    },
-    {
-     "edital": "Edital nº 037/2026",
-     "orgao": "MUNICIPIO DE CORGUINHO",
-     "cidade": "Corguinho",
-     "uf": "MS",
-     "link_pncp": "https://pncp.gov.br/app/editais/03501525000107/2026/76",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49874",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº 041/2026",
-     "orgao": "MUNICIPIO DE SERRO",
-     "cidade": "Serro",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/18303271000181/2026/250",
-     "url_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50002",
-     "visto_em": "2026-11-25"
     }
    ]
   },
@@ -1069,6 +1069,45 @@
    ]
   },
   {
+   "dominio": "empro.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-09",
+   "visto_em": "2026-12-12",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 14320/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1089",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-12"
+    }
+   ]
+  },
+  {
    "dominio": "jacutinga.mg.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1303,36 +1342,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/46523239000147/2026/571",
      "url_origem": "https://compras.saobernardo.sp.gov.br/",
      "visto_em": "2026-11-24"
-    }
-   ]
-  },
-  {
-   "dominio": "empro.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-09",
-   "visto_em": "2026-12-09",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 14320/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1089",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-09"
-    },
-    {
-     "edital": "Edital nº 14298/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-09"
     }
    ]
   },
@@ -1659,11 +1668,11 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1440,
-  "com_origem": 1135,
-  "sem_origem": 305,
-  "rodadas": 36,
-  "ultima_rodada": "2026-12-12T01:20",
+  "editais_lidos": 1480,
+  "com_origem": 1170,
+  "sem_origem": 310,
+  "rodadas": 37,
+  "ultima_rodada": "2026-12-12T23:12",
   "campos_usados": {
    "link_sistema_origem": 35
   }
