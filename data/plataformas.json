@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T23:12",
+ "gerado": "2026-12-13T23:07",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 540,
-   "visto_em": "2026-12-12"
+   "vezes": 558,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -48,8 +48,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 17,
-   "visto_em": "2026-12-12"
+   "vezes": 18,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "bll.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 107,
-   "visto_em": "2026-12-12"
+   "vezes": 109,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 65,
-   "visto_em": "2026-12-12"
+   "vezes": 68,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 20,
-   "visto_em": "2026-12-12"
+   "vezes": 21,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 18,
-   "visto_em": "2026-12-12"
+   "vezes": 19,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 137,
-   "visto_em": "2026-12-12"
+   "vezes": 143,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 63,
-   "visto_em": "2026-12-12"
+   "vezes": 64,
+   "visto_em": "2026-12-13"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -411,8 +411,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-12",
-   "vezes": 16,
+   "visto_em": "2026-12-13",
+   "vezes": 17,
    "exemplos": [
     {
      "edital": "Edital nº 037/2026",
@@ -904,6 +904,54 @@
    ]
   },
   {
+   "dominio": "empro.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-09",
+   "visto_em": "2026-12-13",
+   "vezes": 4,
+   "exemplos": [
+    {
+     "edital": "Edital nº 14320/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1089",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-12"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-13"
+    }
+   ]
+  },
+  {
    "dominio": "licitamaisbrasil.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1069,41 +1117,41 @@
    ]
   },
   {
-   "dominio": "empro.com.br",
+   "dominio": "compras.manaus.am.gov.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
-   "primeira_vez": "2026-12-09",
-   "visto_em": "2026-12-12",
+   "primeira_vez": "2026-11-20",
+   "visto_em": "2026-12-13",
    "vezes": 3,
    "exemplos": [
     {
-     "edital": "Edital nº 14320/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1089",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-09"
+     "edital": "Edital nº 113/2026",
+     "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
+     "cidade": "Manaus",
+     "uf": "AM",
+     "link_pncp": "https://pncp.gov.br/app/editais/04461836000144/2026/60",
+     "url_origem": "https://compras.manaus.am.gov.br/publico/item_em_andamento.asp?id=142274",
+     "visto_em": "2026-11-20"
     },
     {
-     "edital": "Edital nº 14298/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-09"
+     "edital": "Edital nº 113/2026",
+     "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
+     "cidade": "Manaus",
+     "uf": "AM",
+     "link_pncp": "https://pncp.gov.br/app/editais/04461836000144/2026/60",
+     "url_origem": "https://compras.manaus.am.gov.br/publico/item_em_andamento.asp?id=142274",
+     "visto_em": "2026-11-22"
     },
     {
-     "edital": "Edital nº 14298/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-12"
+     "edital": "Edital nº 119/2026",
+     "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
+     "cidade": "Manaus",
+     "uf": "AM",
+     "link_pncp": "https://pncp.gov.br/app/editais/04461836000144/2026/65",
+     "url_origem": "https://compras.manaus.am.gov.br/publico/item_em_andamento.asp?id=142352",
+     "visto_em": "2026-12-13"
     }
    ]
   },
@@ -1281,36 +1329,6 @@
      "uf": "SP",
      "link_pncp": "https://pncp.gov.br/app/editais/46523015000135/2026/491",
      "url_origem": "https://compras.barueri.sp.gov.br/Default.aspx",
-     "visto_em": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "dominio": "compras.manaus.am.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-20",
-   "visto_em": "2026-11-22",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 113/2026",
-     "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
-     "cidade": "Manaus",
-     "uf": "AM",
-     "link_pncp": "https://pncp.gov.br/app/editais/04461836000144/2026/60",
-     "url_origem": "https://compras.manaus.am.gov.br/publico/item_em_andamento.asp?id=142274",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 113/2026",
-     "orgao": "MANAUS SECRETARIA MUNICIPAL DE SAUDE",
-     "cidade": "Manaus",
-     "uf": "AM",
-     "link_pncp": "https://pncp.gov.br/app/editais/04461836000144/2026/60",
-     "url_origem": "https://compras.manaus.am.gov.br/publico/item_em_andamento.asp?id=142274",
      "visto_em": "2026-11-22"
     }
    ]
@@ -1668,13 +1686,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1480,
-  "com_origem": 1170,
-  "sem_origem": 310,
-  "rodadas": 37,
-  "ultima_rodada": "2026-12-12T23:12",
+  "editais_lidos": 1520,
+  "com_origem": 1206,
+  "sem_origem": 314,
+  "rodadas": 38,
+  "ultima_rodada": "2026-12-13T23:07",
   "campos_usados": {
-   "link_sistema_origem": 35
+   "link_sistema_origem": 36
   }
  }
 }
