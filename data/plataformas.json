@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T23:07",
+ "gerado": "2026-12-15T04:52",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 558,
-   "visto_em": "2026-12-13"
+   "vezes": 579,
+   "visto_em": "2026-12-15"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 109,
-   "visto_em": "2026-12-13"
+   "vezes": 111,
+   "visto_em": "2026-12-15"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 68,
-   "visto_em": "2026-12-13"
+   "vezes": 72,
+   "visto_em": "2026-12-15"
   },
   {
    "dominio": "licitar.digital",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 143,
-   "visto_em": "2026-12-13"
+   "vezes": 146,
+   "visto_em": "2026-12-15"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 64,
-   "visto_em": "2026-12-13"
+   "vezes": 66,
+   "visto_em": "2026-12-15"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -525,8 +525,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-12",
-   "vezes": 11,
+   "visto_em": "2026-12-15",
+   "vezes": 12,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -574,6 +574,64 @@
      "visto_em": "2026-11-22"
     }
    ]
+  },
+  {
+   "dominio": "portaldecompras.recife.pe.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "ignorar",
+   "primeira_vez": "2026-11-12",
+   "visto_em": "2026-12-15",
+   "vezes": 9,
+   "exemplos": [
+    {
+     "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Recife",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/41090291000133/2026/230",
+     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
+     "visto_em": "2026-11-12"
+    },
+    {
+     "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Recife",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/41090291000133/2026/230",
+     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
+     "visto_em": "2026-11-12"
+    },
+    {
+     "edital": "Aviso de Contratação Direta nº 5010.0222/2026",
+     "orgao": "AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA - EMLURB",
+     "cidade": "Recife",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11497013000134/2026/122",
+     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
+     "visto_em": "2026-11-16"
+    },
+    {
+     "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Recife",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/41090291000133/2026/230",
+     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
+     "visto_em": "2026-11-16"
+    },
+    {
+     "edital": "Aviso de Contratação Direta nº 5010.0222/2026",
+     "orgao": "AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA - EMLURB",
+     "cidade": "Recife",
+     "uf": "PE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11497013000134/2026/122",
+     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
+     "visto_em": "2026-11-17"
+    }
+   ],
+   "nota": "Recife/PE, ~2.100 km do DF: frete come a margem de descartavel. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
    "dominio": "187.17.201.73",
@@ -634,64 +692,6 @@
    "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
-   "dominio": "portaldecompras.recife.pe.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "ignorar",
-   "primeira_vez": "2026-11-12",
-   "visto_em": "2026-12-04",
-   "vezes": 8,
-   "exemplos": [
-    {
-     "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Recife",
-     "uf": "PE",
-     "link_pncp": "https://pncp.gov.br/app/editais/41090291000133/2026/230",
-     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
-     "visto_em": "2026-11-12"
-    },
-    {
-     "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Recife",
-     "uf": "PE",
-     "link_pncp": "https://pncp.gov.br/app/editais/41090291000133/2026/230",
-     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
-     "visto_em": "2026-11-12"
-    },
-    {
-     "edital": "Aviso de Contratação Direta nº 5010.0222/2026",
-     "orgao": "AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA - EMLURB",
-     "cidade": "Recife",
-     "uf": "PE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11497013000134/2026/122",
-     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
-     "visto_em": "2026-11-16"
-    },
-    {
-     "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Recife",
-     "uf": "PE",
-     "link_pncp": "https://pncp.gov.br/app/editais/41090291000133/2026/230",
-     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
-     "visto_em": "2026-11-16"
-    },
-    {
-     "edital": "Aviso de Contratação Direta nº 5010.0222/2026",
-     "orgao": "AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA - EMLURB",
-     "cidade": "Recife",
-     "uf": "PE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11497013000134/2026/122",
-     "url_origem": "http://portaldecompras.recife.pe.gov.br/",
-     "visto_em": "2026-11-17"
-    }
-   ],
-   "nota": "Recife/PE, ~2.100 km do DF: frete come a margem de descartavel. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
    "dominio": "pregaobanrisul.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -748,6 +748,63 @@
     }
    ],
    "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
+  },
+  {
+   "dominio": "empro.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-09",
+   "visto_em": "2026-12-15",
+   "vezes": 5,
+   "exemplos": [
+    {
+     "edital": "Edital nº 14320/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1089",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-09"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-12"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-13"
+    },
+    {
+     "edital": "Edital nº 14298/2026",
+     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
+     "cidade": "São José do Rio Preto",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
+     "url_origem": "https://compras.empro.com.br/",
+     "visto_em": "2026-12-15"
+    }
+   ]
   },
   {
    "dominio": "tocosdomoji.mg.gov.br",
@@ -900,54 +957,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
      "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
      "visto_em": "2026-12-06"
-    }
-   ]
-  },
-  {
-   "dominio": "empro.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-09",
-   "visto_em": "2026-12-13",
-   "vezes": 4,
-   "exemplos": [
-    {
-     "edital": "Edital nº 14320/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1089",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-09"
-    },
-    {
-     "edital": "Edital nº 14298/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-09"
-    },
-    {
-     "edital": "Edital nº 14298/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-12"
-    },
-    {
-     "edital": "Edital nº 14298/2026",
-     "orgao": "MUNICIPIO DE SAO JOSE DO RIO PRETO",
-     "cidade": "São José do Rio Preto",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
-     "url_origem": "https://compras.empro.com.br/",
-     "visto_em": "2026-12-13"
     }
    ]
   },
@@ -1686,13 +1695,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1520,
-  "com_origem": 1206,
-  "sem_origem": 314,
-  "rodadas": 38,
-  "ultima_rodada": "2026-12-13T23:07",
+  "editais_lidos": 1560,
+  "com_origem": 1241,
+  "sem_origem": 319,
+  "rodadas": 39,
+  "ultima_rodada": "2026-12-15T04:52",
   "campos_usados": {
-   "link_sistema_origem": 36
+   "link_sistema_origem": 35
   }
  }
 }
