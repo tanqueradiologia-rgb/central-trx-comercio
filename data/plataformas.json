@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T01:52",
+ "gerado": "2026-12-16T17:03",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 599,
+   "vezes": 622,
    "visto_em": "2026-12-16"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 113,
+   "vezes": 115,
    "visto_em": "2026-12-16"
   },
   {
@@ -88,7 +88,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 76,
+   "vezes": 80,
    "visto_em": "2026-12-16"
   },
   {
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 21,
-   "visto_em": "2026-12-13"
+   "vezes": 22,
+   "visto_em": "2026-12-16"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,7 +121,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 149,
+   "vezes": 151,
    "visto_em": "2026-12-16"
   },
   {
@@ -468,8 +468,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-17",
-   "visto_em": "2026-12-12",
-   "vezes": 16,
+   "visto_em": "2026-12-16",
+   "vezes": 17,
    "exemplos": [
     {
      "edital": "Aviso de Contratação Direta nº (20475) | 37-0/2026",
@@ -517,6 +517,64 @@
      "visto_em": "2026-11-19"
     }
    ]
+  },
+  {
+   "dominio": "pregaobanrisul.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "ignorar",
+   "primeira_vez": "2026-11-13",
+   "visto_em": "2026-12-16",
+   "vezes": 12,
+   "exemplos": [
+    {
+     "edital": "Edital nº 0030/2026",
+     "orgao": "MUNICIPIO DE CANDIDO GODOI",
+     "cidade": "Cândido Godói",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
+     "visto_em": "2026-11-13"
+    },
+    {
+     "edital": "Edital nº 0277/2026",
+     "orgao": "MUNICIPIO DE CANOAS",
+     "cidade": "Canoas",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/88577416000118/2026/232",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0277_2026/359419",
+     "visto_em": "2026-11-16"
+    },
+    {
+     "edital": "Edital nº 0074/2026",
+     "orgao": "MUNICIPIO DE INDEPENDENCIA",
+     "cidade": "Independência",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
+     "visto_em": "2026-11-17"
+    },
+    {
+     "edital": "Edital nº 0074/2026",
+     "orgao": "MUNICIPIO DE INDEPENDENCIA",
+     "cidade": "Independência",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
+     "visto_em": "2026-11-18"
+    },
+    {
+     "edital": "Edital nº 0030/2026",
+     "orgao": "MUNICIPIO DE CANDIDO GODOI",
+     "cidade": "Cândido Godói",
+     "uf": "RS",
+     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
+     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
+     "visto_em": "2026-11-19"
+    }
+   ],
+   "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
    "dominio": "siades.es.gov.br",
@@ -634,64 +692,6 @@
    "nota": "Recife/PE, ~2.100 km do DF: frete come a margem de descartavel. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
-   "dominio": "pregaobanrisul.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "ignorar",
-   "primeira_vez": "2026-11-13",
-   "visto_em": "2026-12-16",
-   "vezes": 10,
-   "exemplos": [
-    {
-     "edital": "Edital nº 0030/2026",
-     "orgao": "MUNICIPIO DE CANDIDO GODOI",
-     "cidade": "Cândido Godói",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
-     "visto_em": "2026-11-13"
-    },
-    {
-     "edital": "Edital nº 0277/2026",
-     "orgao": "MUNICIPIO DE CANOAS",
-     "cidade": "Canoas",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/88577416000118/2026/232",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0277_2026/359419",
-     "visto_em": "2026-11-16"
-    },
-    {
-     "edital": "Edital nº 0074/2026",
-     "orgao": "MUNICIPIO DE INDEPENDENCIA",
-     "cidade": "Independência",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
-     "visto_em": "2026-11-17"
-    },
-    {
-     "edital": "Edital nº 0074/2026",
-     "orgao": "MUNICIPIO DE INDEPENDENCIA",
-     "cidade": "Independência",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612826000190/2026/1131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0074_2026/359636",
-     "visto_em": "2026-11-18"
-    },
-    {
-     "edital": "Edital nº 0030/2026",
-     "orgao": "MUNICIPIO DE CANDIDO GODOI",
-     "cidade": "Cândido Godói",
-     "uf": "RS",
-     "link_pncp": "https://pncp.gov.br/app/editais/87612842000182/2026/131",
-     "url_origem": "https://pregaobanrisul.com.br/editais/0030_2026/359376",
-     "visto_em": "2026-11-19"
-    }
-   ],
-   "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
    "dominio": "187.17.201.73",
    "nome": "",
    "tipo": "a classificar",
@@ -803,6 +803,63 @@
      "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
      "url_origem": "https://compras.empro.com.br/",
      "visto_em": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "dominio": "licitamaisbrasil.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-20",
+   "visto_em": "2026-12-16",
+   "vezes": 5,
+   "exemplos": [
+    {
+     "edital": "Edital nº 0132026PEFME/2026",
+     "orgao": "MUNICIPIO DE APUIARES",
+     "cidade": "Apuiarés",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 0132026PEFME/2026",
+     "orgao": "MUNICIPIO DE APUIARES",
+     "cidade": "Apuiarés",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº PE 50/2026",
+     "orgao": "MUNICIPIO DE BATATAIS",
+     "cidade": "Batatais",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
+     "visto_em": "2026-12-02"
+    },
+    {
+     "edital": "Edital nº PE 50/2026",
+     "orgao": "MUNICIPIO DE BATATAIS",
+     "cidade": "Batatais",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
+     "visto_em": "2026-12-02"
+    },
+    {
+     "edital": "Edital nº PE-068/2026-CPC/PMVG/2026",
+     "orgao": "MUNICIPIO DE VARGEM GRANDE",
+     "cidade": "Vargem Grande",
+     "uf": "MA",
+     "link_pncp": "https://pncp.gov.br/app/editais/05648738000183/2026/116",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/5HXYzg3dIxkzFw2Q",
+     "visto_em": "2026-12-16"
     }
    ]
   },
@@ -957,54 +1014,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
      "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
      "visto_em": "2026-12-06"
-    }
-   ]
-  },
-  {
-   "dominio": "licitamaisbrasil.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-20",
-   "visto_em": "2026-12-02",
-   "vezes": 4,
-   "exemplos": [
-    {
-     "edital": "Edital nº 0132026PEFME/2026",
-     "orgao": "MUNICIPIO DE APUIARES",
-     "cidade": "Apuiarés",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 0132026PEFME/2026",
-     "orgao": "MUNICIPIO DE APUIARES",
-     "cidade": "Apuiarés",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº PE 50/2026",
-     "orgao": "MUNICIPIO DE BATATAIS",
-     "cidade": "Batatais",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
-     "visto_em": "2026-12-02"
-    },
-    {
-     "edital": "Edital nº PE 50/2026",
-     "orgao": "MUNICIPIO DE BATATAIS",
-     "cidade": "Batatais",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
-     "visto_em": "2026-12-02"
     }
    ]
   },
@@ -1695,13 +1704,14 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1600,
-  "com_origem": 1279,
-  "sem_origem": 321,
-  "rodadas": 40,
-  "ultima_rodada": "2026-12-16T01:52",
+  "editais_lidos": 1640,
+  "com_origem": 1315,
+  "sem_origem": 325,
+  "rodadas": 41,
+  "ultima_rodada": "2026-12-16T17:03",
   "campos_usados": {
-   "link_sistema_origem": 38
+   "link_sistema_origem": 35,
+   "link_processo_eletronico (varredura)": 1
   }
  }
 }

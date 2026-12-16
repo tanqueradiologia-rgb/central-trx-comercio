@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T01:47",
+ "gerado": "2026-12-16T16:57",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -819,20 +819,6 @@
    "novo_em": "2026-12-11"
   },
   {
-   "id": "15126437000305-1-005095/2026",
-   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 74/2026",
-   "objeto": "Registro de Preços para a aquisição de Produtos para Saúde - Insumos para o laboratório de análises clínicas para atender as necessidades do Hospital Universitário de Brasília.",
-   "valor": null,
-   "prazo": "2027-01-04",
-   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5095",
-   "visto_em": "2026-12-15T04:47",
-   "novo_em": "2026-12-15"
-  },
-  {
    "id": "02451938000153-1-000409/2026",
    "orgao": "MUNICIPIO DE ITABERAI",
    "cidade": "Itaberaí",
@@ -843,6 +829,20 @@
    "valor": null,
    "prazo": "2027-01-04",
    "link": "https://pncp.gov.br/app/editais/02451938000153/2026/409",
+   "visto_em": "2026-12-15T04:47",
+   "novo_em": "2026-12-15"
+  },
+  {
+   "id": "15126437000305-1-005095/2026",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 74/2026",
+   "objeto": "Registro de Preços para a aquisição de Produtos para Saúde - Insumos para o laboratório de análises clínicas para atender as necessidades do Hospital Universitário de Brasília.",
+   "valor": null,
+   "prazo": "2027-01-11",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5095",
    "visto_em": "2026-12-15T04:47",
    "novo_em": "2026-12-15"
   },
