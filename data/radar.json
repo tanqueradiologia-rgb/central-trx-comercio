@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T04:47",
+ "gerado": "2026-12-16T01:47",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -651,6 +651,20 @@
    "novo_em": "2026-12-04"
   },
   {
+   "id": "06129491000151-1-000158/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE DE GOIANDIRA",
+   "cidade": "Goiandira",
+   "uf": "GO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº (40409) | 6546-0/2026",
+   "objeto": "SOLICITAÇÃO DE AQUISIÇÃO EMERGENCIAL DE MATERIAIS HOSPITALARES DESTINADOS À ESTRUTURAÇÃO DE UNIDADE BÁSICA DE SAÚDE (UBS) TIPO 1 HIGOR FABRICIO MARTINS RAIMUNDO DO MUNICÍPIO DE GOIANDIRA-GO.",
+   "valor": null,
+   "prazo": "2026-12-16",
+   "link": "https://pncp.gov.br/app/editais/06129491000151/2026/158",
+   "visto_em": "2026-12-16T01:47",
+   "novo_em": "2026-12-16"
+  },
+  {
    "id": "01067479000146-1-000270/2026",
    "orgao": "MUNICIPIO DE ANAPOLIS",
    "cidade": "Anápolis",
@@ -747,6 +761,20 @@
    "link": "https://pncp.gov.br/app/editais/01179647000195/2026/414",
    "visto_em": "2026-11-22T14:54",
    "novo_em": "2026-11-22"
+  },
+  {
+   "id": "15126437000305-1-005113/2026",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 141/2026",
+   "objeto": "Aquisição centralizada de produtos para saúde (Equipos e Cateteres), por meio de Dispensa Eletrônica, destinada à contratação dos itens fracassados do Pregão Eletrônico SRP nº 90057/2026 - processo 23477.006178/2026-19, visando atender às necessidades dos hospitais universitários federais sob gestão da Rede HU Brasil, pelo período de 12 (doze) meses.",
+   "valor": null,
+   "prazo": "2026-12-21",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5113",
+   "visto_em": "2026-12-16T01:47",
+   "novo_em": "2026-12-16"
   },
   {
    "id": "00097857000171-1-000162/2026",
