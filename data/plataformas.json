@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T17:03",
+ "gerado": "2026-12-17T13:49",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 622,
-   "visto_em": "2026-12-16"
+   "vezes": 634,
+   "visto_em": "2026-12-17"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 115,
-   "visto_em": "2026-12-16"
+   "vezes": 117,
+   "visto_em": "2026-12-17"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 80,
-   "visto_em": "2026-12-16"
+   "vezes": 87,
+   "visto_em": "2026-12-17"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 22,
-   "visto_em": "2026-12-16"
+   "vezes": 24,
+   "visto_em": "2026-12-17"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 151,
-   "visto_em": "2026-12-16"
+   "vezes": 155,
+   "visto_em": "2026-12-17"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 62,
-   "visto_em": "2026-12-12"
+   "vezes": 65,
+   "visto_em": "2026-12-17"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -525,8 +525,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-13",
-   "visto_em": "2026-12-16",
-   "vezes": 12,
+   "visto_em": "2026-12-17",
+   "vezes": 13,
    "exemplos": [
     {
      "edital": "Edital nº 0030/2026",
@@ -750,6 +750,63 @@
    "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
+   "dominio": "licitamaisbrasil.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-20",
+   "visto_em": "2026-12-17",
+   "vezes": 6,
+   "exemplos": [
+    {
+     "edital": "Edital nº 0132026PEFME/2026",
+     "orgao": "MUNICIPIO DE APUIARES",
+     "cidade": "Apuiarés",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 0132026PEFME/2026",
+     "orgao": "MUNICIPIO DE APUIARES",
+     "cidade": "Apuiarés",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº PE 50/2026",
+     "orgao": "MUNICIPIO DE BATATAIS",
+     "cidade": "Batatais",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
+     "visto_em": "2026-12-02"
+    },
+    {
+     "edital": "Edital nº PE 50/2026",
+     "orgao": "MUNICIPIO DE BATATAIS",
+     "cidade": "Batatais",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
+     "visto_em": "2026-12-02"
+    },
+    {
+     "edital": "Edital nº PE-068/2026-CPC/PMVG/2026",
+     "orgao": "MUNICIPIO DE VARGEM GRANDE",
+     "cidade": "Vargem Grande",
+     "uf": "MA",
+     "link_pncp": "https://pncp.gov.br/app/editais/05648738000183/2026/116",
+     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/5HXYzg3dIxkzFw2Q",
+     "visto_em": "2026-12-16"
+    }
+   ]
+  },
+  {
    "dominio": "empro.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -803,63 +860,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
      "url_origem": "https://compras.empro.com.br/",
      "visto_em": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "dominio": "licitamaisbrasil.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-20",
-   "visto_em": "2026-12-16",
-   "vezes": 5,
-   "exemplos": [
-    {
-     "edital": "Edital nº 0132026PEFME/2026",
-     "orgao": "MUNICIPIO DE APUIARES",
-     "cidade": "Apuiarés",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 0132026PEFME/2026",
-     "orgao": "MUNICIPIO DE APUIARES",
-     "cidade": "Apuiarés",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/07438468000101/2026/35",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/RNMQX1quoSldv-ZI",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº PE 50/2026",
-     "orgao": "MUNICIPIO DE BATATAIS",
-     "cidade": "Batatais",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
-     "visto_em": "2026-12-02"
-    },
-    {
-     "edital": "Edital nº PE 50/2026",
-     "orgao": "MUNICIPIO DE BATATAIS",
-     "cidade": "Batatais",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/45299104000187/2026/186",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/FT4Txdo-SmVao--m",
-     "visto_em": "2026-12-02"
-    },
-    {
-     "edital": "Edital nº PE-068/2026-CPC/PMVG/2026",
-     "orgao": "MUNICIPIO DE VARGEM GRANDE",
-     "cidade": "Vargem Grande",
-     "uf": "MA",
-     "link_pncp": "https://pncp.gov.br/app/editais/05648738000183/2026/116",
-     "url_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/5HXYzg3dIxkzFw2Q",
-     "visto_em": "2026-12-16"
     }
    ]
   },
@@ -1412,6 +1412,36 @@
    ]
   },
   {
+   "dominio": "m2atecnologia.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-03",
+   "visto_em": "2026-12-17",
+   "vezes": 2,
+   "exemplos": [
+    {
+     "edital": "Edital nº Nº 0212.02-2026-SRP-/2026",
+     "orgao": "MUNICIPIO DE IBICUITINGA",
+     "cidade": "Ibicuitinga",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/12461646000155/2026/56",
+     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/G6qT_uQ9SpyyWB_FLvf8KA.hJ08GirmwFS1/",
+     "visto_em": "2026-12-03"
+    },
+    {
+     "edital": "Edital nº 1512.01-26PEPM/2027",
+     "orgao": "MUNICIPIO DE MILHA",
+     "cidade": "Milhã",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/06741565000106/2027/4",
+     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/3MZkSZ0hS7aFtXIUzUmT7A.qOA3YQ6y4Fzg/",
+     "visto_em": "2026-12-17"
+    }
+   ]
+  },
+  {
    "dominio": "portalserratalhada.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1556,23 +1586,23 @@
    ]
   },
   {
-   "dominio": "m2atecnologia.com.br",
+   "dominio": "licitacoari.com.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
-   "primeira_vez": "2026-12-03",
-   "visto_em": "2026-12-03",
+   "primeira_vez": "2026-12-17",
+   "visto_em": "2026-12-17",
    "vezes": 1,
    "exemplos": [
     {
-     "edital": "Edital nº Nº 0212.02-2026-SRP-/2026",
-     "orgao": "MUNICIPIO DE IBICUITINGA",
-     "cidade": "Ibicuitinga",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/12461646000155/2026/56",
-     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/G6qT_uQ9SpyyWB_FLvf8KA.hJ08GirmwFS1/",
-     "visto_em": "2026-12-03"
+     "edital": "Edital nº 098/2026",
+     "orgao": "MUNICIPIO DE COARI",
+     "cidade": "Coari",
+     "uf": "AM",
+     "link_pncp": "https://pncp.gov.br/app/editais/04262432000121/2026/206",
+     "url_origem": "http://www.licitacoari.com.br",
+     "visto_em": "2026-12-17"
     }
    ]
   },
@@ -1704,14 +1734,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1640,
-  "com_origem": 1315,
-  "sem_origem": 325,
-  "rodadas": 41,
-  "ultima_rodada": "2026-12-16T17:03",
+  "editais_lidos": 1680,
+  "com_origem": 1349,
+  "sem_origem": 331,
+  "rodadas": 42,
+  "ultima_rodada": "2026-12-17T13:49",
   "campos_usados": {
-   "link_sistema_origem": 35,
-   "link_processo_eletronico (varredura)": 1
+   "link_sistema_origem": 34
   }
  }
 }
