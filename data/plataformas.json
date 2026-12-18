@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T13:28",
+ "gerado": "2026-12-18T17:46",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,7 +19,7 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 661,
+   "vezes": 681,
    "visto_em": "2026-12-18"
   },
   {
@@ -59,7 +59,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 118,
+   "vezes": 120,
    "visto_em": "2026-12-18"
   },
   {
@@ -88,7 +88,7 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 88,
+   "vezes": 89,
    "visto_em": "2026-12-18"
   },
   {
@@ -99,7 +99,7 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 25,
+   "vezes": 26,
    "visto_em": "2026-12-18"
   },
   {
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 155,
-   "visto_em": "2026-12-17"
+   "vezes": 156,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -170,7 +170,7 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 74,
+   "vezes": 76,
    "visto_em": "2026-12-18"
   },
   {
@@ -525,8 +525,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-13",
-   "visto_em": "2026-12-17",
-   "vezes": 13,
+   "visto_em": "2026-12-18",
+   "vezes": 15,
    "exemplos": [
     {
      "edital": "Edital nº 0030/2026",
@@ -583,8 +583,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-15",
-   "vezes": 12,
+   "visto_em": "2026-12-18",
+   "vezes": 14,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -641,7 +641,7 @@
    "decisao": "ignorar",
    "primeira_vez": "2026-11-12",
    "visto_em": "2026-12-18",
-   "vezes": 11,
+   "vezes": 12,
    "exemplos": [
     {
      "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
@@ -1565,6 +1565,27 @@
    ]
   },
   {
+   "dominio": "diario.cachoeira.ba.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-18",
+   "visto_em": "2026-12-18",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 023/2026",
+     "orgao": "MUNICIPIO DE CACHOEIRA",
+     "cidade": "Cachoeira",
+     "uf": "BA",
+     "link_pncp": "https://pncp.gov.br/app/editais/13828397000156/2026/238",
+     "url_origem": "https://diario.cachoeira.ba.gov.br/homepage",
+     "visto_em": "2026-12-18"
+    }
+   ]
+  },
+  {
    "dominio": "licitacimlago.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1712,6 +1733,27 @@
    ]
   },
   {
+   "dominio": "siga.ms.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-18",
+   "visto_em": "2026-12-18",
+   "vezes": 1,
+   "exemplos": [
+    {
+     "edital": "Edital nº 048/2026",
+     "orgao": "SECRETARIA DE ESTADO DE ADMINISTRACAO E DESBUROCRATIZACAO",
+     "cidade": "Campo Grande",
+     "uf": "MS",
+     "link_pncp": "https://pncp.gov.br/app/editais/02940523000143/2026/79",
+     "url_origem": "https://www.siga.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/1188/dados-edital",
+     "visto_em": "2026-12-18"
+    }
+   ]
+  },
+  {
    "dominio": "transparencia.herculandia.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1734,13 +1776,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1720,
-  "com_origem": 1385,
-  "sem_origem": 335,
-  "rodadas": 43,
-  "ultima_rodada": "2026-12-18T13:28",
+  "editais_lidos": 1760,
+  "com_origem": 1419,
+  "sem_origem": 341,
+  "rodadas": 44,
+  "ultima_rodada": "2026-12-18T17:46",
   "campos_usados": {
-   "link_sistema_origem": 36
+   "link_sistema_origem": 34
   }
  }
 }
