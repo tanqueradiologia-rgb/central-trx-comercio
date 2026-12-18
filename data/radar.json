@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T13:43",
+ "gerado": "2026-12-18T13:22",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -831,6 +831,34 @@
    "link": "https://pncp.gov.br/app/editais/10791831000182/2026/50",
    "visto_em": "2026-12-03T09:43",
    "novo_em": "2026-12-03"
+  },
+  {
+   "id": "03296968000790-1-000032/2026",
+   "orgao": "SENAC - SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - ADMINIS",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 16/2026",
+   "objeto": "Aquisição de materiais descartáveis e de consumo destinados às atividades educacionais, empresas pedagógicas e ambientes de prática profissional das áreas de Gastronomia, Produção Alimentícia, Saúde, Beleza, Moda e demais segmentos educacionais do Senac - AR/DF.",
+   "valor": null,
+   "prazo": "2027-01-07",
+   "link": "https://pncp.gov.br/app/editais/03296968000790/2026/32",
+   "visto_em": "2026-12-18T13:22",
+   "novo_em": "2026-12-18"
+  },
+  {
+   "id": "15126437000305-1-000038/2027",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 20/2027",
+   "objeto": "Aquisição de Produtos para Saúde. Insumo para CME (papel grau cirúrgico. Modalidade de Pregão Eletrônico - Sistema de Registro de Preços. Para o HC/UFG/HUBRASIL",
+   "valor": null,
+   "prazo": "2027-01-07",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2027/38",
+   "visto_em": "2026-12-18T13:22",
+   "novo_em": "2026-12-18"
   },
   {
    "id": "15126437000305-1-005095/2026",

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T13:49",
+ "gerado": "2026-12-18T13:28",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 634,
-   "visto_em": "2026-12-17"
+   "vezes": 661,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 117,
-   "visto_em": "2026-12-17"
+   "vezes": 118,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 87,
-   "visto_em": "2026-12-17"
+   "vezes": 88,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 24,
-   "visto_em": "2026-12-17"
+   "vezes": 25,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 71,
-   "visto_em": "2026-12-16"
+   "vezes": 74,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -217,8 +217,8 @@
    "prioridade": 3,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. Lotes estaduais grandes podem pagar o frete aereo DF-Manaus; disputar caso a caso.",
-   "vezes": 7,
-   "visto_em": "2026-11-23"
+   "vezes": 9,
+   "visto_em": "2026-12-18"
   },
   {
    "dominio": "celic.rs.gov.br",
@@ -640,8 +640,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-12",
-   "visto_em": "2026-12-16",
-   "vezes": 10,
+   "visto_em": "2026-12-18",
+   "vezes": 11,
    "exemplos": [
     {
      "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
@@ -1734,13 +1734,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1680,
-  "com_origem": 1349,
-  "sem_origem": 331,
-  "rodadas": 42,
-  "ultima_rodada": "2026-12-17T13:49",
+  "editais_lidos": 1720,
+  "com_origem": 1385,
+  "sem_origem": 335,
+  "rodadas": 43,
+  "ultima_rodada": "2026-12-18T13:28",
   "campos_usados": {
-   "link_sistema_origem": 34
+   "link_sistema_origem": 36
   }
  }
 }
