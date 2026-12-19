@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T12:33",
+ "gerado": "2026-12-19T16:56",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -1779,8 +1779,8 @@
   "editais_lidos": 1760,
   "com_origem": 1419,
   "sem_origem": 341,
-  "rodadas": 45,
-  "ultima_rodada": "2026-12-19T12:33",
+  "rodadas": 46,
+  "ultima_rodada": "2026-12-19T16:56",
   "campos_usados": {
    "link_sistema_origem": 34
   }
