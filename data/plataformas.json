@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T16:56",
+ "gerado": "2026-12-20T12:49",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 681,
-   "visto_em": "2026-12-18"
+   "vezes": 700,
+   "visto_em": "2026-12-20"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 120,
-   "visto_em": "2026-12-18"
+   "vezes": 122,
+   "visto_em": "2026-12-20"
   },
   {
    "dominio": "bionexo.com",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 26,
-   "visto_em": "2026-12-18"
+   "vezes": 27,
+   "visto_em": "2026-12-20"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 76,
-   "visto_em": "2026-12-18"
+   "vezes": 83,
+   "visto_em": "2026-12-20"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -525,8 +525,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-13",
-   "visto_em": "2026-12-18",
-   "vezes": 15,
+   "visto_em": "2026-12-20",
+   "vezes": 17,
    "exemplos": [
     {
      "edital": "Edital nº 0030/2026",
@@ -583,8 +583,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-18",
-   "vezes": 14,
+   "visto_em": "2026-12-20",
+   "vezes": 16,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -640,8 +640,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "ignorar",
    "primeira_vez": "2026-11-12",
-   "visto_em": "2026-12-18",
-   "vezes": 12,
+   "visto_em": "2026-12-20",
+   "vezes": 13,
    "exemplos": [
     {
      "edital": "Edital nº GC-SEPLAG-002-PL 0032/2026",
@@ -1776,11 +1776,11 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1760,
-  "com_origem": 1419,
-  "sem_origem": 341,
-  "rodadas": 46,
-  "ultima_rodada": "2026-12-19T16:56",
+  "editais_lidos": 1800,
+  "com_origem": 1453,
+  "sem_origem": 347,
+  "rodadas": 47,
+  "ultima_rodada": "2026-12-20T12:49",
   "campos_usados": {
    "link_sistema_origem": 34
   }
