@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T17:17",
+ "gerado": "2026-12-21T16:57",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 720,
-   "visto_em": "2026-12-20"
+   "vezes": 733,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 124,
-   "visto_em": "2026-12-20"
+   "vezes": 129,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 89,
-   "visto_em": "2026-12-18"
+   "vezes": 91,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 28,
-   "visto_em": "2026-12-20"
+   "vezes": 29,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 157,
-   "visto_em": "2026-12-20"
+   "vezes": 161,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 65,
-   "visto_em": "2026-12-17"
+   "vezes": 66,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 89,
-   "visto_em": "2026-12-20"
+   "vezes": 90,
+   "visto_em": "2026-12-21"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -756,8 +756,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-20",
-   "visto_em": "2026-12-17",
-   "vezes": 6,
+   "visto_em": "2026-12-21",
+   "vezes": 7,
    "exemplos": [
     {
      "edital": "Edital nº 0132026PEFME/2026",
@@ -1252,6 +1252,45 @@
    ]
   },
   {
+   "dominio": "m2atecnologia.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-03",
+   "visto_em": "2026-12-21",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº Nº 0212.02-2026-SRP-/2026",
+     "orgao": "MUNICIPIO DE IBICUITINGA",
+     "cidade": "Ibicuitinga",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/12461646000155/2026/56",
+     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/G6qT_uQ9SpyyWB_FLvf8KA.hJ08GirmwFS1/",
+     "visto_em": "2026-12-03"
+    },
+    {
+     "edital": "Edital nº 1512.01-26PEPM/2027",
+     "orgao": "MUNICIPIO DE MILHA",
+     "cidade": "Milhã",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/06741565000106/2027/4",
+     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/3MZkSZ0hS7aFtXIUzUmT7A.qOA3YQ6y4Fzg/",
+     "visto_em": "2026-12-17"
+    },
+    {
+     "edital": "Edital nº 1512.01-26PEPM/2027",
+     "orgao": "MUNICIPIO DE MILHA",
+     "cidade": "Milhã",
+     "uf": "CE",
+     "link_pncp": "https://pncp.gov.br/app/editais/06741565000106/2027/4",
+     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/3MZkSZ0hS7aFtXIUzUmT7A.qOA3YQ6y4Fzg/",
+     "visto_em": "2026-12-21"
+    }
+   ]
+  },
+  {
    "dominio": "transparencia-ocmblue.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1412,32 +1451,32 @@
    ]
   },
   {
-   "dominio": "m2atecnologia.com.br",
+   "dominio": "licitacoari.com.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
-   "primeira_vez": "2026-12-03",
-   "visto_em": "2026-12-17",
+   "primeira_vez": "2026-12-17",
+   "visto_em": "2026-12-21",
    "vezes": 2,
    "exemplos": [
     {
-     "edital": "Edital nº Nº 0212.02-2026-SRP-/2026",
-     "orgao": "MUNICIPIO DE IBICUITINGA",
-     "cidade": "Ibicuitinga",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/12461646000155/2026/56",
-     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/G6qT_uQ9SpyyWB_FLvf8KA.hJ08GirmwFS1/",
-     "visto_em": "2026-12-03"
+     "edital": "Edital nº 098/2026",
+     "orgao": "MUNICIPIO DE COARI",
+     "cidade": "Coari",
+     "uf": "AM",
+     "link_pncp": "https://pncp.gov.br/app/editais/04262432000121/2026/206",
+     "url_origem": "http://www.licitacoari.com.br",
+     "visto_em": "2026-12-17"
     },
     {
-     "edital": "Edital nº 1512.01-26PEPM/2027",
-     "orgao": "MUNICIPIO DE MILHA",
-     "cidade": "Milhã",
-     "uf": "CE",
-     "link_pncp": "https://pncp.gov.br/app/editais/06741565000106/2027/4",
-     "url_origem": "http://precodereferencia.m2atecnologia.com.br/c/3MZkSZ0hS7aFtXIUzUmT7A.qOA3YQ6y4Fzg/",
-     "visto_em": "2026-12-17"
+     "edital": "Edital nº 098/2026",
+     "orgao": "MUNICIPIO DE COARI",
+     "cidade": "Coari",
+     "uf": "AM",
+     "link_pncp": "https://pncp.gov.br/app/editais/04262432000121/2026/206",
+     "url_origem": "http://www.licitacoari.com.br",
+     "visto_em": "2026-12-21"
     }
    ]
   },
@@ -1607,23 +1646,23 @@
    ]
   },
   {
-   "dominio": "licitacoari.com.br",
+   "dominio": "licitapp.com.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
-   "primeira_vez": "2026-12-17",
-   "visto_em": "2026-12-17",
+   "primeira_vez": "2026-12-21",
+   "visto_em": "2026-12-21",
    "vezes": 1,
    "exemplos": [
     {
-     "edital": "Edital nº 098/2026",
-     "orgao": "MUNICIPIO DE COARI",
-     "cidade": "Coari",
-     "uf": "AM",
-     "link_pncp": "https://pncp.gov.br/app/editais/04262432000121/2026/206",
-     "url_origem": "http://www.licitacoari.com.br",
-     "visto_em": "2026-12-17"
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-21"
     }
    ]
   },
@@ -1776,13 +1815,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1840,
-  "com_origem": 1488,
-  "sem_origem": 352,
-  "rodadas": 48,
-  "ultima_rodada": "2026-12-20T17:17",
+  "editais_lidos": 1880,
+  "com_origem": 1519,
+  "sem_origem": 361,
+  "rodadas": 49,
+  "ultima_rodada": "2026-12-21T16:57",
   "campos_usados": {
-   "link_sistema_origem": 35
+   "link_sistema_origem": 31
   }
  }
 }

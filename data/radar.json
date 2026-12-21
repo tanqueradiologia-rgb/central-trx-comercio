@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T17:11",
+ "gerado": "2026-12-21T16:51",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -777,20 +777,6 @@
    "novo_em": "2026-12-11"
   },
   {
-   "id": "00394494010441-1-000606/2026",
-   "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 229/2026",
-   "objeto": "Aquisição de  materiais de Atendimento Pré-Hospitalar (APH), a fim de atender necessidades da Polícia Rodoviária Federal",
-   "valor": null,
-   "prazo": "2026-12-23",
-   "link": "https://pncp.gov.br/app/editais/00394494010441/2026/606",
-   "visto_em": "2026-12-11T00:38",
-   "novo_em": "2026-12-11"
-  },
-  {
    "id": "00394700000108-1-000495/2026",
    "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
    "cidade": "Brasília",
@@ -873,6 +859,20 @@
    "link": "https://pncp.gov.br/app/editais/15126437000305/2027/38",
    "visto_em": "2026-12-18T13:22",
    "novo_em": "2026-12-18"
+  },
+  {
+   "id": "00394494010441-1-000606/2026",
+   "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 229/2026",
+   "objeto": "Aquisição de  materiais de Atendimento Pré-Hospitalar (APH), a fim de atender necessidades da Polícia Rodoviária Federal",
+   "valor": null,
+   "prazo": "2027-01-11",
+   "link": "https://pncp.gov.br/app/editais/00394494010441/2026/606",
+   "visto_em": "2026-12-11T00:38",
+   "novo_em": "2026-12-11"
   },
   {
    "id": "15126437000305-1-005095/2026",
