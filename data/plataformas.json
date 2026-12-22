@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T16:57",
+ "gerado": "2026-12-22T14:42",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 733,
-   "visto_em": "2026-12-21"
+   "vezes": 764,
+   "visto_em": "2026-12-22"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -48,8 +48,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 18,
-   "visto_em": "2026-12-13"
+   "vezes": 19,
+   "visto_em": "2026-12-22"
   },
   {
    "dominio": "bll.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 129,
-   "visto_em": "2026-12-21"
+   "vezes": 130,
+   "visto_em": "2026-12-22"
   },
   {
    "dominio": "bionexo.com",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 29,
-   "visto_em": "2026-12-21"
+   "vezes": 30,
+   "visto_em": "2026-12-22"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 20,
-   "visto_em": "2026-12-16"
+   "vezes": 22,
+   "visto_em": "2026-12-22"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 161,
-   "visto_em": "2026-12-21"
+   "vezes": 162,
+   "visto_em": "2026-12-22"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -1481,6 +1481,36 @@
    ]
   },
   {
+   "dominio": "licitapp.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-21",
+   "visto_em": "2026-12-22",
+   "vezes": 2,
+   "exemplos": [
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-21"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-22"
+    }
+   ]
+  },
+  {
    "dominio": "portalserratalhada.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1646,27 +1676,6 @@
    ]
   },
   {
-   "dominio": "licitapp.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-21",
-   "visto_em": "2026-12-21",
-   "vezes": 1,
-   "exemplos": [
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-21"
-    }
-   ]
-  },
-  {
    "dominio": "morungaba.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1815,13 +1824,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1880,
-  "com_origem": 1519,
-  "sem_origem": 361,
-  "rodadas": 49,
-  "ultima_rodada": "2026-12-21T16:57",
+  "editais_lidos": 1920,
+  "com_origem": 1557,
+  "sem_origem": 363,
+  "rodadas": 50,
+  "ultima_rodada": "2026-12-22T14:42",
   "campos_usados": {
-   "link_sistema_origem": 31
+   "link_sistema_origem": 38
   }
  }
 }
