@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T14:32",
+ "gerado": "2026-12-24T14:27",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 778,
-   "visto_em": "2026-12-23"
+   "vezes": 808,
+   "visto_em": "2026-12-24"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 135,
-   "visto_em": "2026-12-23"
+   "vezes": 136,
+   "visto_em": "2026-12-24"
   },
   {
    "dominio": "bionexo.com",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 31,
-   "visto_em": "2026-12-23"
+   "vezes": 32,
+   "visto_em": "2026-12-24"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 22,
-   "visto_em": "2026-12-22"
+   "vezes": 23,
+   "visto_em": "2026-12-24"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 167,
-   "visto_em": "2026-12-23"
+   "vezes": 168,
+   "visto_em": "2026-12-24"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -257,8 +257,8 @@
    "prioridade": 4,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 3,
-   "visto_em": "2026-12-23"
+   "vezes": 4,
+   "visto_em": "2026-12-24"
   },
   {
    "dominio": "atende.net",
@@ -1018,6 +1018,54 @@
    ]
   },
   {
+   "dominio": "licitapp.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-21",
+   "visto_em": "2026-12-24",
+   "vezes": 4,
+   "exemplos": [
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-21"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-22"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-23"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-24"
+    }
+   ]
+  },
+  {
    "dominio": "alcinopolis.ms.gov.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1252,45 +1300,6 @@
    ]
   },
   {
-   "dominio": "licitapp.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-21",
-   "visto_em": "2026-12-23",
-   "vezes": 3,
-   "exemplos": [
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-21"
-    },
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-22"
-    },
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-23"
-    }
-   ]
-  },
-  {
    "dominio": "m2atecnologia.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1520,6 +1529,36 @@
    ]
   },
   {
+   "dominio": "municipioonline.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-23",
+   "visto_em": "2026-12-24",
+   "vezes": 2,
+   "exemplos": [
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-23"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-24"
+    }
+   ]
+  },
+  {
    "dominio": "portalserratalhada.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1706,27 +1745,6 @@
    ]
   },
   {
-   "dominio": "municipioonline.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-23",
-   "visto_em": "2026-12-23",
-   "vezes": 1,
-   "exemplos": [
-    {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
-     "visto_em": "2026-12-23"
-    }
-   ]
-  },
-  {
    "dominio": "portaldecomprasnilopolis.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1854,14 +1872,14 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 1960,
-  "com_origem": 1590,
-  "sem_origem": 370,
-  "rodadas": 51,
-  "ultima_rodada": "2026-12-23T14:32",
+  "editais_lidos": 2000,
+  "com_origem": 1627,
+  "sem_origem": 373,
+  "rodadas": 52,
+  "ultima_rodada": "2026-12-24T14:27",
   "campos_usados": {
-   "link_processo_eletronico (varredura)": 1,
-   "link_sistema_origem": 32
+   "link_sistema_origem": 36,
+   "link_processo_eletronico (varredura)": 1
   }
  }
 }

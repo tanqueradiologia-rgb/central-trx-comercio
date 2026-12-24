@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T14:27",
+ "gerado": "2026-12-24T14:21",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -915,6 +915,20 @@
    "link": "https://pncp.gov.br/app/editais/00394429000100/2026/3286",
    "visto_em": "2026-12-07T20:53",
    "novo_em": "2026-12-07"
+  },
+  {
+   "id": "15126437000305-1-005194/2026",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 69/2026",
+   "objeto": "Aquisição de insumos para anatomia patológica, a fim de atender às necessidades do Hospital Universitário de Brasília (HUB).",
+   "valor": null,
+   "prazo": "2027-01-20",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5194",
+   "visto_em": "2026-12-24T14:21",
+   "novo_em": "2026-12-24"
   }
  ]
 }
