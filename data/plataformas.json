@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T14:22",
+ "gerado": "2026-12-26T13:35",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 821,
-   "visto_em": "2026-12-25"
+   "vezes": 842,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 141,
-   "visto_em": "2026-12-25"
+   "vezes": 142,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 95,
-   "visto_em": "2026-12-25"
+   "vezes": 96,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 33,
-   "visto_em": "2026-12-25"
+   "vezes": 34,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 23,
-   "visto_em": "2026-12-24"
+   "vezes": 24,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 174,
-   "visto_em": "2026-12-25"
+   "vezes": 178,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 68,
-   "visto_em": "2026-12-25"
+   "vezes": 69,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 92,
-   "visto_em": "2026-12-25"
+   "vezes": 94,
+   "visto_em": "2026-12-26"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -807,6 +807,63 @@
    "nota": "Prefeitura de Queiroz/SP (~3 mil hab), portal em IP sem TLS. Decisao do Marcos em 15/11/2026: ignorar."
   },
   {
+   "dominio": "licitapp.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-21",
+   "visto_em": "2026-12-26",
+   "vezes": 6,
+   "exemplos": [
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-21"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-22"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-23"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "edital": "Edital nº 00028826/2026",
+     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
+     "cidade": "São João del Rei",
+     "uf": "MG",
+     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
+     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
+     "visto_em": "2026-12-25"
+    }
+   ]
+  },
+  {
    "dominio": "empro.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -860,63 +917,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
      "url_origem": "https://compras.empro.com.br/",
      "visto_em": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "dominio": "licitapp.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-21",
-   "visto_em": "2026-12-25",
-   "vezes": 5,
-   "exemplos": [
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-21"
-    },
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-22"
-    },
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-23"
-    },
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "edital": "Edital nº 00028826/2026",
-     "orgao": "MUNICIPIO DE SAO JOAO DEL REI",
-     "cidade": "São João del Rei",
-     "uf": "MG",
-     "link_pncp": "https://pncp.gov.br/app/editais/17749896000290/2026/92",
-     "url_origem": "https://fmssaojoaodelrei.licitapp.com.br//",
-     "visto_em": "2026-12-25"
     }
    ]
   },
@@ -1071,6 +1071,54 @@
      "link_pncp": "https://pncp.gov.br/app/editais/11228564000100/2026/186",
      "url_origem": "https://compras.campogrande.ms.gov.br/licitacao-pub/#/licitacao-visualizacao/513/dados-edital",
      "visto_em": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "dominio": "municipioonline.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-23",
+   "visto_em": "2026-12-26",
+   "vezes": 4,
+   "exemplos": [
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-23"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-25"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-26"
     }
    ]
   },
@@ -1348,45 +1396,6 @@
    ]
   },
   {
-   "dominio": "municipioonline.com.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-23",
-   "visto_em": "2026-12-25",
-   "vezes": 3,
-   "exemplos": [
-    {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
-     "visto_em": "2026-12-23"
-    },
-    {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
-     "visto_em": "2026-12-25"
-    }
-   ]
-  },
-  {
    "dominio": "transparencia-ocmblue.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -1422,6 +1431,45 @@
      "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
      "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
      "visto_em": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "dominio": "transparencia.herculandia.sp.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-07",
+   "visto_em": "2026-12-26",
+   "vezes": 3,
+   "exemplos": [
+    {
+     "edital": "Edital nº 35/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/349",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
+     "visto_em": "2026-12-07"
+    },
+    {
+     "edital": "Edital nº 38/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
+     "visto_em": "2026-12-25"
+    },
+    {
+     "edital": "Edital nº 38/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
+     "visto_em": "2026-12-26"
     }
    ]
   },
@@ -1633,36 +1681,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/45195963000126/2026/36",
      "url_origem": "http://www.pregaoareiassp.com.br",
      "visto_em": "2026-11-24"
-    }
-   ]
-  },
-  {
-   "dominio": "transparencia.herculandia.sp.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-07",
-   "visto_em": "2026-12-25",
-   "vezes": 2,
-   "exemplos": [
-    {
-     "edital": "Edital nº 35/2026",
-     "orgao": "MUNICIPIO DE HERCULANDIA",
-     "cidade": "Herculândia",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/349",
-     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
-     "visto_em": "2026-12-07"
-    },
-    {
-     "edital": "Edital nº 38/2026",
-     "orgao": "MUNICIPIO DE HERCULANDIA",
-     "cidade": "Herculândia",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
-     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
-     "visto_em": "2026-12-25"
     }
    ]
   },
@@ -1899,13 +1917,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 2040,
-  "com_origem": 1661,
-  "sem_origem": 379,
-  "rodadas": 53,
-  "ultima_rodada": "2026-12-25T14:22",
+  "editais_lidos": 2080,
+  "com_origem": 1696,
+  "sem_origem": 384,
+  "rodadas": 54,
+  "ultima_rodada": "2026-12-26T13:35",
   "campos_usados": {
-   "link_sistema_origem": 33,
+   "link_sistema_origem": 34,
    "link_processo_eletronico (varredura)": 1
   }
  }

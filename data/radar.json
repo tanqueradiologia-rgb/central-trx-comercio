@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T14:16",
+ "gerado": "2026-12-26T13:29",
  "teto": 60000.0,
  "ufs": [
   "DF",
@@ -887,6 +887,20 @@
    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5095",
    "visto_em": "2026-12-15T04:47",
    "novo_em": "2026-12-15"
+  },
+  {
+   "id": "11839890000146-1-000053/2026",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE",
+   "cidade": "Vila Boa",
+   "uf": "GO",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº (4223) | 19-0/2026",
+   "objeto": "Abertura de processo licitatório para aquisição de insumos médico-hospitalares",
+   "valor": null,
+   "prazo": "2027-01-11",
+   "link": "https://pncp.gov.br/app/editais/11839890000146/2026/53",
+   "visto_em": "2026-12-26T13:29",
+   "novo_em": "2026-12-26"
   },
   {
    "id": "08942610000116-1-000121/2026",
