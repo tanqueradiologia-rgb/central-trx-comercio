@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26T13:35",
+ "gerado": "2026-12-27T14:06",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 842,
-   "visto_em": "2026-12-26"
+   "vezes": 856,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -59,8 +59,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 142,
-   "visto_em": "2026-12-26"
+   "vezes": 146,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "bionexo.com",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 96,
-   "visto_em": "2026-12-26"
+   "vezes": 97,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 34,
-   "visto_em": "2026-12-26"
+   "vezes": 35,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 178,
-   "visto_em": "2026-12-26"
+   "vezes": 184,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 69,
-   "visto_em": "2026-12-26"
+   "vezes": 70,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -170,8 +170,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 94,
-   "visto_em": "2026-12-26"
+   "vezes": 95,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "compras.mg.gov.br",
@@ -257,8 +257,8 @@
    "prioridade": 4,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 5,
-   "visto_em": "2026-12-25"
+   "vezes": 6,
+   "visto_em": "2026-12-27"
   },
   {
    "dominio": "atende.net",
@@ -698,8 +698,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-20",
-   "visto_em": "2026-12-25",
-   "vezes": 9,
+   "visto_em": "2026-12-27",
+   "vezes": 10,
    "exemplos": [
     {
      "edital": "Edital nº 0132026PEFME/2026",
@@ -813,8 +813,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-12-21",
-   "visto_em": "2026-12-26",
-   "vezes": 6,
+   "visto_em": "2026-12-27",
+   "vezes": 7,
    "exemplos": [
     {
      "edital": "Edital nº 00028826/2026",
@@ -917,6 +917,63 @@
      "link_pncp": "https://pncp.gov.br/app/editais/46588950000180/2026/1087",
      "url_origem": "https://compras.empro.com.br/",
      "visto_em": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "dominio": "municipioonline.com.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-12-23",
+   "visto_em": "2026-12-27",
+   "vezes": 5,
+   "exemplos": [
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-23"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-25"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-26"
+    },
+    {
+     "edital": "Edital nº 009/2026",
+     "orgao": "FUNDO MUNICIPAL DE SAUDE",
+     "cidade": "Campo do Brito",
+     "uf": "SE",
+     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
+     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "visto_em": "2026-12-27"
     }
    ]
   },
@@ -1075,50 +1132,50 @@
    ]
   },
   {
-   "dominio": "municipioonline.com.br",
+   "dominio": "transparencia.herculandia.sp.gov.br",
    "nome": "",
    "tipo": "a classificar",
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
-   "primeira_vez": "2026-12-23",
-   "visto_em": "2026-12-26",
+   "primeira_vez": "2026-12-07",
+   "visto_em": "2026-12-27",
    "vezes": 4,
    "exemplos": [
     {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
-     "visto_em": "2026-12-23"
+     "edital": "Edital nº 35/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/349",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
+     "visto_em": "2026-12-07"
     },
     {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "edital": "Edital nº 38/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
      "visto_em": "2026-12-25"
     },
     {
-     "edital": "Edital nº 009/2026",
-     "orgao": "FUNDO MUNICIPAL DE SAUDE",
-     "cidade": "Campo do Brito",
-     "uf": "SE",
-     "link_pncp": "https://pncp.gov.br/app/editais/11266975000182/2026/23",
-     "url_origem": "https://www.municipioonline.com.br/se//campodobrito/cidadao/publicacaolicitacoes",
+     "edital": "Edital nº 38/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
      "visto_em": "2026-12-26"
+    },
+    {
+     "edital": "Edital nº 38/2026",
+     "orgao": "MUNICIPIO DE HERCULANDIA",
+     "cidade": "Herculândia",
+     "uf": "SP",
+     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
+     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
+     "visto_em": "2026-12-27"
     }
    ]
   },
@@ -1431,45 +1488,6 @@
      "link_pncp": "https://pncp.gov.br/app/editais/15309267000132/2026/20",
      "url_origem": "https://transparencia-ocmblue.com.br/douradina/licitacoes/licitacao?id=1310",
      "visto_em": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "dominio": "transparencia.herculandia.sp.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-12-07",
-   "visto_em": "2026-12-26",
-   "vezes": 3,
-   "exemplos": [
-    {
-     "edital": "Edital nº 35/2026",
-     "orgao": "MUNICIPIO DE HERCULANDIA",
-     "cidade": "Herculândia",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/349",
-     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
-     "visto_em": "2026-12-07"
-    },
-    {
-     "edital": "Edital nº 38/2026",
-     "orgao": "MUNICIPIO DE HERCULANDIA",
-     "cidade": "Herculândia",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
-     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
-     "visto_em": "2026-12-25"
-    },
-    {
-     "edital": "Edital nº 38/2026",
-     "orgao": "MUNICIPIO DE HERCULANDIA",
-     "cidade": "Herculândia",
-     "uf": "SP",
-     "link_pncp": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
-     "url_origem": "http://transparencia.herculandia.sp.gov.br:5656/comprasedital/",
-     "visto_em": "2026-12-26"
     }
    ]
   },
@@ -1917,13 +1935,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 2080,
-  "com_origem": 1696,
-  "sem_origem": 384,
-  "rodadas": 54,
-  "ultima_rodada": "2026-12-26T13:35",
+  "editais_lidos": 2120,
+  "com_origem": 1729,
+  "sem_origem": 391,
+  "rodadas": 55,
+  "ultima_rodada": "2026-12-27T14:06",
   "campos_usados": {
-   "link_sistema_origem": 34,
+   "link_sistema_origem": 32,
    "link_processo_eletronico (varredura)": 1
   }
  }
