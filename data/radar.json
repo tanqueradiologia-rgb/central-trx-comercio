@@ -1,25 +1,11 @@
 {
- "gerado": "2026-12-28T17:55",
+ "gerado": "2026-12-29T15:08",
  "teto": 60000.0,
  "ufs": [
   "DF",
   "GO"
  ],
  "itens": [
-  {
-   "id": "00394700000108-1-000457/2026",
-   "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 260/2026",
-   "objeto": "Aquisição regular de insumos para a saúde, DISCO DE LIXA e outros, em sistema de registro de preços, para atender às necessidades da Secretaria de Saúde – DF, conforme especificações e quantitativos constantes no Anexo I do Edital.",
-   "valor": null,
-   "prazo": "2026-11-13",
-   "link": "https://pncp.gov.br/app/editais/00394700000108/2026/457",
-   "visto_em": "2026-11-12T19:21",
-   "novo_em": "2026-11-12"
-  },
   {
    "id": "25141524000123-1-001003/2026",
    "orgao": "SECRETARIA MUNICIPAL DE SAUDE",
@@ -917,6 +903,20 @@
    "novo_em": "2026-12-15"
   },
   {
+   "id": "00394544000185-1-002813/2026",
+   "orgao": "MINISTERIO DA SAUDE",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Pregão - Eletrônico",
+   "edital": "Edital nº 181/2026",
+   "objeto": "Registro de Preços para aquisição de  CATETER PERIFÉRICO 18 GAU, EQUIPO DE INFUSÃO VENOSA MICROGOTAS E MÁSCARA CIRÚRGICA, com vistas a assegurar a continuidade da assistência à saúde no âmbito do Sistema Único de Saúde (SUS) e o abastecimento regular para atendimento ao Programa de Calamidade Pública e às demandas da Saúde Indígena, conforme demais especificações contidas no Edital e seus Anexos.",
+   "valor": null,
+   "prazo": "2027-01-14",
+   "link": "https://pncp.gov.br/app/editais/00394544000185/2026/2813",
+   "visto_em": "2026-12-29T15:08",
+   "novo_em": "2026-12-29"
+  },
+  {
    "id": "00394429000100-1-003286/2026",
    "orgao": "COMANDO DA AERONAUTICA",
    "cidade": "Anápolis",
@@ -943,6 +943,20 @@
    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/5194",
    "visto_em": "2026-12-24T14:21",
    "novo_em": "2026-12-24"
+  },
+  {
+   "id": "01181585000156-1-000302/2026",
+   "orgao": "MUNICIPIO DE PIRES DO RIO",
+   "cidade": "Pires do Rio",
+   "uf": "GO",
+   "modalidade": "Dispensa",
+   "edital": "Aviso de Contratação Direta nº 26926/2026",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE MATERIAIS DE CONSUMO ODONTOLÓGICO, DESTINADOS AO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS (CEO) DO MUNICÍPIO DE PIRES RIO/GO, VISANDO GARANTIR",
+   "valor": null,
+   "prazo": "2027-02-09",
+   "link": "https://pncp.gov.br/app/editais/01181585000156/2026/302",
+   "visto_em": "2026-12-29T15:08",
+   "novo_em": "2026-12-29"
   }
  ]
 }
