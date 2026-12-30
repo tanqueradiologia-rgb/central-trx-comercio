@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T15:14",
+ "gerado": "2026-12-30T14:54",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 889,
-   "visto_em": "2026-12-29"
+   "vezes": 913,
+   "visto_em": "2026-12-30"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 104,
-   "visto_em": "2026-12-29"
+   "vezes": 108,
+   "visto_em": "2026-12-30"
   },
   {
    "dominio": "licitar.digital",
@@ -110,8 +110,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Decisao do Marcos em 15/11/2026: manter e cadastrar no gratuito. FHEMIG compra material hospitalar com frequencia; frete rodoviario DF-BH viavel.",
-   "vezes": 26,
-   "visto_em": "2026-12-28"
+   "vezes": 28,
+   "visto_em": "2026-12-30"
   },
   {
    "dominio": "portaldecompraspublicas.com.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 192,
-   "visto_em": "2026-12-29"
+   "vezes": 194,
+   "visto_em": "2026-12-30"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 73,
-   "visto_em": "2026-12-29"
+   "vezes": 75,
+   "visto_em": "2026-12-30"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -405,6 +405,63 @@
  ],
  "novas": [
   {
+   "dominio": "siades.es.gov.br",
+   "nome": "",
+   "tipo": "a classificar",
+   "situacao_comercio": "sem cadastro",
+   "decisao": "a avaliar",
+   "primeira_vez": "2026-11-19",
+   "visto_em": "2026-12-30",
+   "vezes": 21,
+   "exemplos": [
+    {
+     "edital": "Edital nº 145/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
+     "visto_em": "2026-11-19"
+    },
+    {
+     "edital": "Edital nº 145/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 149/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
+     "visto_em": "2026-11-20"
+    },
+    {
+     "edital": "Edital nº 145/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
+     "visto_em": "2026-11-22"
+    },
+    {
+     "edital": "Edital nº 149/2026",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "cidade": "Vitória",
+     "uf": "ES",
+     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
+     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
+     "visto_em": "2026-11-22"
+    }
+   ]
+  },
+  {
    "dominio": "pregaobanrisul.com.br",
    "nome": "",
    "tipo": "a classificar",
@@ -461,63 +518,6 @@
     }
    ],
    "nota": "Pregao Banrisul (RS), 1 vista, municipio pequeno e distante. Decisao do Marcos em 15/11/2026: ignorar."
-  },
-  {
-   "dominio": "siades.es.gov.br",
-   "nome": "",
-   "tipo": "a classificar",
-   "situacao_comercio": "sem cadastro",
-   "decisao": "a avaliar",
-   "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-28",
-   "vezes": 19,
-   "exemplos": [
-    {
-     "edital": "Edital nº 145/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
-     "visto_em": "2026-11-19"
-    },
-    {
-     "edital": "Edital nº 145/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 149/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
-     "visto_em": "2026-11-20"
-    },
-    {
-     "edital": "Edital nº 145/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/333",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2435/dados-edital",
-     "visto_em": "2026-11-22"
-    },
-    {
-     "edital": "Edital nº 149/2026",
-     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-     "cidade": "Vitória",
-     "uf": "ES",
-     "link_pncp": "https://pncp.gov.br/app/editais/27080605002059/2026/337",
-     "url_origem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2460/dados-edital",
-     "visto_em": "2026-11-22"
-    }
-   ]
   },
   {
    "dominio": "comprasbr.com.br",
@@ -1944,14 +1944,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 2200,
-  "com_origem": 1795,
-  "sem_origem": 405,
-  "rodadas": 57,
-  "ultima_rodada": "2026-12-29T15:14",
+  "editais_lidos": 2240,
+  "com_origem": 1831,
+  "sem_origem": 409,
+  "rodadas": 58,
+  "ultima_rodada": "2026-12-30T14:54",
   "campos_usados": {
-   "link_sistema_origem": 29,
-   "link_processo_eletronico (varredura)": 1
+   "link_sistema_origem": 36
   }
  }
 }
