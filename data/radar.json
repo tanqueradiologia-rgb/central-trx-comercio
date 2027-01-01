@@ -1,25 +1,11 @@
 {
- "gerado": "2026-12-31T14:58",
+ "gerado": "2027-01-01T15:20",
  "teto": 60000.0,
  "ufs": [
   "DF",
   "GO"
  ],
  "itens": [
-  {
-   "id": "25141524000123-1-001003/2026",
-   "orgao": "SECRETARIA MUNICIPAL DE SAUDE",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "modalidade": "Pregão - Eletrônico",
-   "edital": "Edital nº 113/2026",
-   "objeto": "Aquisição insumos odontológicos, por meio da modalidade PREGÃO ELETRÔNICO EM REMESSA ÚNICA, a fim de atender às demandas das Unidades de Saúde da Secretaria Municipal de Saúde de Goiânia, conforme condições e exigências estabelecidas",
-   "valor": null,
-   "prazo": "2026-11-16",
-   "link": "https://pncp.gov.br/app/editais/25141524000123/2026/1003",
-   "visto_em": "2026-11-12T19:21",
-   "novo_em": "2026-11-12"
-  },
   {
    "id": "35840659000130-1-000096/2026",
    "orgao": "UNIVERSIDADE FEDERAL DE JATAI",

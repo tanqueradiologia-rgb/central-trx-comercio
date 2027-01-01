@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T15:03",
+ "gerado": "2027-01-01T15:25",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 943,
-   "visto_em": "2026-12-31"
+   "vezes": 957,
+   "visto_em": "2027-01-01"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 110,
-   "visto_em": "2026-12-31"
+   "vezes": 116,
+   "visto_em": "2027-01-01"
   },
   {
    "dominio": "licitar.digital",
@@ -99,8 +99,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 35,
-   "visto_em": "2026-12-27"
+   "vezes": 36,
+   "visto_em": "2027-01-01"
   },
   {
    "dominio": "www1.compras.mg.gov.br",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 196,
-   "visto_em": "2026-12-31"
+   "vezes": 199,
+   "visto_em": "2027-01-01"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 77,
-   "visto_em": "2026-12-31"
+   "vezes": 82,
+   "visto_em": "2027-01-01"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -526,8 +526,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-13",
-   "vezes": 17,
+   "visto_em": "2027-01-01",
+   "vezes": 18,
    "exemplos": [
     {
      "edital": "Edital nº 037/2026",
@@ -927,8 +927,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-12-07",
-   "visto_em": "2026-12-29",
-   "vezes": 6,
+   "visto_em": "2027-01-01",
+   "vezes": 7,
    "exemplos": [
     {
      "edital": "Edital nº 35/2026",
@@ -1944,13 +1944,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 2280,
-  "com_origem": 1868,
-  "sem_origem": 412,
-  "rodadas": 59,
-  "ultima_rodada": "2026-12-31T15:03",
+  "editais_lidos": 2320,
+  "com_origem": 1899,
+  "sem_origem": 421,
+  "rodadas": 60,
+  "ultima_rodada": "2027-01-01T15:25",
   "campos_usados": {
-   "link_sistema_origem": 37
+   "link_sistema_origem": 31
   }
  }
 }
