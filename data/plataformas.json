@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T15:25",
+ "gerado": "2027-01-02T14:03",
  "origem": "Carga inicial de 13/11/2026, do levantamento Plataformas_Compras_Publicas_2026-11-12.xlsx",
  "conhecidas": [
   {
@@ -19,8 +19,8 @@
    "prioridade": 1,
    "situacao_comercio": "sem cadastro",
    "nota": "Raiz da habilitacao. Sem SICAF nao ha federal nem EBSERH.",
-   "vezes": 957,
-   "visto_em": "2027-01-01"
+   "vezes": 987,
+   "visto_em": "2027-01-02"
   },
   {
    "dominio": "portalfornecedor.isgh.org.br",
@@ -88,8 +88,8 @@
    "prioridade": 2,
    "situacao_comercio": "sem cadastro",
    "nota": "Perfil de municipio pequeno, que e o volume inicial desejado.",
-   "vezes": 116,
-   "visto_em": "2027-01-01"
+   "vezes": 118,
+   "visto_em": "2027-01-02"
   },
   {
    "dominio": "licitar.digital",
@@ -121,8 +121,8 @@
    "prioridade": 2,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 199,
-   "visto_em": "2027-01-01"
+   "vezes": 201,
+   "visto_em": "2027-01-02"
   },
   {
    "dominio": "bbmnetlicitacoes.com.br",
@@ -150,8 +150,8 @@
    "prioridade": 3,
    "situacao_comercio": "",
    "nota": "",
-   "vezes": 82,
-   "visto_em": "2027-01-01"
+   "vezes": 84,
+   "visto_em": "2027-01-02"
   },
   {
    "dominio": "compras.prosaude.org.br",
@@ -411,8 +411,8 @@
    "situacao_comercio": "sem cadastro",
    "decisao": "a avaliar",
    "primeira_vez": "2026-11-19",
-   "visto_em": "2026-12-31",
-   "vezes": 22,
+   "visto_em": "2027-01-02",
+   "vezes": 23,
    "exemplos": [
     {
      "edital": "Edital nº 145/2026",
@@ -1944,13 +1944,13 @@
   }
  ],
  "estatistica": {
-  "editais_lidos": 2320,
-  "com_origem": 1899,
-  "sem_origem": 421,
-  "rodadas": 60,
-  "ultima_rodada": "2027-01-01T15:25",
+  "editais_lidos": 2360,
+  "com_origem": 1936,
+  "sem_origem": 424,
+  "rodadas": 61,
+  "ultima_rodada": "2027-01-02T14:03",
   "campos_usados": {
-   "link_sistema_origem": 31
+   "link_sistema_origem": 37
   }
  }
 }
